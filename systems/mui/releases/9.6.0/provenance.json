@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "upstream": {
+    "repository": "https://github.com/mui/material-ui",
+    "package": "@mui/material",
+    "version": "9.6.0",
+    "commit": "595a6eb64f2c629d0bfaaad43aca86862e963d7c",
+    "source_root": "packages/mui-material/src",
+    "tag": "v9.6.0"
+  },
+  "generation": {
+    "command": "WAX_HOME=\"$wax_home\" wax registry discover --repo-root \"$upstream\" --design-system mui --name \"Material UI\" --language react --root packages/mui-material/src --dry-run",
+    "wax_version": "0.12.0-alpha1",
+    "react_pack_version": "0.12.0-alpha1",
+    "supplement": {
+      "method": "Add missing public default re-exports from packages/mui-material/src/index.js under their published names",
+      "symbols": [
+        "Box",
+        "ClickAwayListener",
+        "Container",
+        "Grid",
+        "NoSsr",
+        "Popper",
+        "Portal",
+        "Stack",
+        "TextareaAutosize"
+      ]
+    }
+  },
+  "component_count": 132,
+  "token_count": 2
+}
