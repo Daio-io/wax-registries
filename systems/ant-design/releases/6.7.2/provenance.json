@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "upstream": {
+    "repository": "https://github.com/ant-design/ant-design",
+    "package": "antd",
+    "version": "6.7.2",
+    "commit": "abffdbe42a6d713fe1374bccdb5e75eb32f6ee96",
+    "source_root": "components",
+    "tag": "6.7.2"
+  },
+  "generation": {
+    "command": "wax registry discover --repo-root \"$upstream\" --design-system ant-design --name \"Ant Design\" --language react --root components --dry-run",
+    "wax_version": "0.12.0-alpha1",
+    "react_pack_version": "0.12.0-alpha1",
+    "public_api_review": {
+      "entry_point": "components/index.ts",
+      "typescript_version": "5.9.3",
+      "method": "Resolve PascalCase runtime exports to TSX declarations with the TypeScript checker. Follow local declaration aliases and review PascalCase static component properties on the exported API. Keep Wax discovery details where available. Use declaration or assignment locations as source evidence for the remaining components.",
+      "wax_discovered_components": 21,
+      "source_reviewed_components": 115
+    }
+  },
+  "component_count": 136
+}

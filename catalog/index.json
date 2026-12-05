@@ -2,6 +2,40 @@
   "schema_version": 1,
   "entries": [
     {
+      "id": "ant-design",
+      "name": "Ant Design",
+      "revision": 1,
+      "subdir": "systems/ant-design/releases/6.7.2",
+      "minimum_wax_version": "0.12.0-alpha1",
+      "definition": {
+        "path": ".wax/wax.config.json",
+        "sha256": "a6d15d74f5ac28d2f522ada46abb8196e7573275f30f8c3ce8cedd98081f7262"
+      },
+      "registries": {
+        "react": {
+          "path": ".wax/registries/react.json",
+          "sha256": "8e672d00bf3ee9a411322166a527c0508d783b1176fb481678666eb39de9e283"
+        }
+      },
+      "provenance": {
+        "path": "provenance.json",
+        "sha256": "b2c5f8b93c25ea44f0ea44b62d5ab57f35d2919623e341fb15e6148998a86b78"
+      },
+      "upstream": [
+        {
+          "source": "https://github.com/ant-design/ant-design",
+          "version": "abffdbe42a6d713fe1374bccdb5e75eb32f6ee96"
+        }
+      ],
+      "coverage": [
+        "Top-level React components and public compound components imported from antd"
+      ],
+      "gaps": [
+        "Package subpath imports and the imperative message and notification APIs",
+        "Theme tokens and complete inherited prop signatures"
+      ]
+    },
+    {
       "id": "neobrutalism",
       "name": "Neobrutalism Components",
       "revision": 1,

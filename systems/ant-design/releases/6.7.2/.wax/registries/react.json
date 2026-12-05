@@ -1,0 +1,3012 @@
+{
+  "components": [
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Affix = React.forwardRef<AffixRef, InternalAffixProps>((props, ref) =>"
+        },
+        "source_evidence": {
+          "end_line": 251,
+          "path": "components/affix/index.tsx",
+          "start_line": 55
+        },
+        "status": "partial"
+      },
+      "id": "ds.affix",
+      "package": "antd",
+      "symbol": "Affix"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Alert = React.forwardRef<AlertRef, AlertProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/alert/Alert.tsx",
+          "start_line": 165,
+          "end_line": 420
+        },
+        "status": "partial"
+      },
+      "id": "ds.alert",
+      "package": "antd",
+      "symbol": "Alert"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Alert.ErrorBoundary = ErrorBoundary;"
+        },
+        "source_evidence": {
+          "path": "components/alert/index.tsx",
+          "start_line": 14,
+          "end_line": 14
+        },
+        "status": "partial"
+      },
+      "id": "ds.alert.error-boundary",
+      "package": "antd",
+      "symbol": "Alert.ErrorBoundary"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Anchor: React.FC<AnchorProps> = (props) =>"
+        },
+        "source_evidence": {
+          "path": "components/anchor/Anchor.tsx",
+          "start_line": 121,
+          "end_line": 437
+        },
+        "status": "partial"
+      },
+      "id": "ds.anchor",
+      "package": "antd",
+      "symbol": "Anchor"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Anchor.Link = AnchorLink;"
+        },
+        "source_evidence": {
+          "path": "components/anchor/index.tsx",
+          "start_line": 15,
+          "end_line": 15
+        },
+        "status": "partial"
+      },
+      "id": "ds.anchor.link",
+      "package": "antd",
+      "symbol": "Anchor.Link"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const App = React.forwardRef<HTMLElement | FragmentInstance, AppProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/app/App.tsx",
+          "start_line": 33,
+          "end_line": 133
+        },
+        "status": "partial"
+      },
+      "id": "ds.app",
+      "package": "antd",
+      "symbol": "App"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const RefAutoComplete = React.forwardRef<RefSelectProps, AutoCompleteProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/auto-complete/AutoComplete.tsx",
+          "start_line": 304,
+          "end_line": 314
+        },
+        "status": "partial"
+      },
+      "id": "ds.auto-complete",
+      "package": "antd",
+      "symbol": "AutoComplete"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "AutoComplete.Option = Option;"
+        },
+        "source_evidence": {
+          "path": "components/auto-complete/index.tsx",
+          "start_line": 25,
+          "end_line": 25
+        },
+        "status": "partial"
+      },
+      "id": "ds.auto-complete.option",
+      "package": "antd",
+      "symbol": "AutoComplete.Option"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Avatar = React.forwardRef<HTMLSpanElement, AvatarProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/avatar/Avatar.tsx",
+          "start_line": 47,
+          "end_line": 233
+        },
+        "status": "partial"
+      },
+      "id": "ds.avatar",
+      "package": "antd",
+      "symbol": "Avatar"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Avatar.Group = AvatarGroup;"
+        },
+        "source_evidence": {
+          "path": "components/avatar/index.tsx",
+          "start_line": 17,
+          "end_line": 17
+        },
+        "status": "partial"
+      },
+      "id": "ds.avatar.group",
+      "package": "antd",
+      "symbol": "Avatar.Group"
+    },
+    {
+      "details": {
+        "deprecation": {
+          "message": "Please use `FloatButton.BackTop` instead."
+        },
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const BackTop: React.FC<React.PropsWithChildren<BackTopProps>> = (props) =>"
+        },
+        "source_evidence": {
+          "end_line": 134,
+          "path": "components/back-top/index.tsx",
+          "start_line": 33
+        },
+        "status": "partial"
+      },
+      "id": "ds.back-top",
+      "package": "antd",
+      "symbol": "BackTop"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Badge = React.forwardRef<HTMLSpanElement, BadgeProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/badge/Badge.tsx",
+          "start_line": 61,
+          "end_line": 315
+        },
+        "status": "partial"
+      },
+      "id": "ds.badge",
+      "package": "antd",
+      "symbol": "Badge"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Badge.Ribbon = Ribbon;"
+        },
+        "source_evidence": {
+          "path": "components/badge/index.tsx",
+          "start_line": 16,
+          "end_line": 16
+        },
+        "status": "partial"
+      },
+      "id": "ds.badge.ribbon",
+      "package": "antd",
+      "symbol": "Badge.Ribbon"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const BorderBeam: React.FC<React.PropsWithChildren<BorderBeamProps>> = (props) =>"
+        },
+        "source_evidence": {
+          "end_line": 136,
+          "path": "components/border-beam/BorderBeam.tsx",
+          "start_line": 44
+        },
+        "status": "partial"
+      },
+      "id": "ds.border-beam",
+      "package": "antd",
+      "symbol": "BorderBeam"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Breadcrumb = React.forwardRef(…)"
+        },
+        "source_evidence": {
+          "path": "components/breadcrumb/Breadcrumb.tsx",
+          "start_line": 316,
+          "end_line": 321
+        },
+        "status": "partial"
+      },
+      "id": "ds.breadcrumb",
+      "package": "antd",
+      "symbol": "Breadcrumb"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Breadcrumb.Item = BreadcrumbItem;"
+        },
+        "source_evidence": {
+          "path": "components/breadcrumb/index.tsx",
+          "start_line": 17,
+          "end_line": 17
+        },
+        "status": "partial"
+      },
+      "id": "ds.breadcrumb.item",
+      "package": "antd",
+      "symbol": "Breadcrumb.Item"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Breadcrumb.Separator = BreadcrumbSeparator;"
+        },
+        "source_evidence": {
+          "path": "components/breadcrumb/index.tsx",
+          "start_line": 18,
+          "end_line": 18
+        },
+        "status": "partial"
+      },
+      "id": "ds.breadcrumb.separator",
+      "package": "antd",
+      "symbol": "Breadcrumb.Separator"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const InternalCompoundedButton = React.forwardRef<HTMLButtonElement | HTMLAnchorElement, ButtonProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/button/Button.tsx",
+          "start_line": 133,
+          "end_line": 500
+        },
+        "status": "partial"
+      },
+      "id": "ds.button",
+      "package": "antd",
+      "symbol": "Button"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Button.Group = Group;"
+        },
+        "source_evidence": {
+          "path": "components/button/Button.tsx",
+          "start_line": 511,
+          "end_line": 511
+        },
+        "status": "partial"
+      },
+      "id": "ds.button.group",
+      "package": "antd",
+      "symbol": "Button.Group"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Calendar = generateCalendar<Dayjs>(…)"
+        },
+        "source_evidence": {
+          "path": "components/calendar/index.tsx",
+          "start_line": 8,
+          "end_line": 8
+        },
+        "status": "partial"
+      },
+      "id": "ds.calendar",
+      "package": "antd",
+      "symbol": "Calendar"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Card = React.forwardRef<HTMLDivElement, CardProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/card/Card.tsx",
+          "start_line": 111,
+          "end_line": 314
+        },
+        "status": "partial"
+      },
+      "id": "ds.card",
+      "package": "antd",
+      "symbol": "Card"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Card.Grid = CardGrid;"
+        },
+        "source_evidence": {
+          "path": "components/card/index.tsx",
+          "start_line": 20,
+          "end_line": 20
+        },
+        "status": "partial"
+      },
+      "id": "ds.card.grid",
+      "package": "antd",
+      "symbol": "Card.Grid"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Card.Meta = CardMeta;"
+        },
+        "source_evidence": {
+          "path": "components/card/index.tsx",
+          "start_line": 21,
+          "end_line": 21
+        },
+        "status": "partial"
+      },
+      "id": "ds.card.meta",
+      "package": "antd",
+      "symbol": "Card.Meta"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Carousel = React.forwardRef<CarouselRef, CarouselProps>((props, ref) =>"
+        },
+        "source_evidence": {
+          "end_line": 194,
+          "path": "components/carousel/index.tsx",
+          "start_line": 55
+        },
+        "status": "partial"
+      },
+      "id": "ds.carousel",
+      "package": "antd",
+      "symbol": "Carousel"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Cascader = React.forwardRef<CascaderRef, CascaderProps<any>>(…)"
+        },
+        "source_evidence": {
+          "path": "components/cascader/index.tsx",
+          "start_line": 210,
+          "end_line": 525
+        },
+        "status": "partial"
+      },
+      "id": "ds.cascader",
+      "package": "antd",
+      "symbol": "Cascader"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Cascader.Panel = CascaderPanel;"
+        },
+        "source_evidence": {
+          "path": "components/cascader/index.tsx",
+          "start_line": 536,
+          "end_line": 536
+        },
+        "status": "partial"
+      },
+      "id": "ds.cascader.panel",
+      "package": "antd",
+      "symbol": "Cascader.Panel"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Checkbox = React.forwardRef<CheckboxRef, CheckboxProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/checkbox/Checkbox.tsx",
+          "start_line": 285,
+          "end_line": 285
+        },
+        "status": "partial"
+      },
+      "id": "ds.checkbox",
+      "package": "antd",
+      "symbol": "Checkbox"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Checkbox.Group = Group;"
+        },
+        "source_evidence": {
+          "path": "components/checkbox/index.tsx",
+          "start_line": 18,
+          "end_line": 18
+        },
+        "status": "partial"
+      },
+      "id": "ds.checkbox.group",
+      "package": "antd",
+      "symbol": "Checkbox.Group"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Col = React.forwardRef<HTMLDivElement, ColProps>((props, ref) =>"
+        },
+        "source_evidence": {
+          "end_line": 158,
+          "path": "components/grid/col.tsx",
+          "start_line": 56
+        },
+        "status": "partial"
+      },
+      "id": "ds.col",
+      "package": "antd",
+      "symbol": "Col"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "export default Object.assign(Collapse, { Panel: CollapsePanel });"
+        },
+        "source_evidence": {
+          "path": "components/collapse/Collapse.tsx",
+          "start_line": 231,
+          "end_line": 231
+        },
+        "status": "partial"
+      },
+      "id": "ds.collapse",
+      "package": "antd",
+      "symbol": "Collapse"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const ColorPicker: CompoundedComponent = (props) =>"
+        },
+        "source_evidence": {
+          "end_line": 341,
+          "path": "components/color-picker/ColorPicker.tsx",
+          "start_line": 38
+        },
+        "status": "partial"
+      },
+      "id": "ds.color-picker",
+      "package": "antd",
+      "symbol": "ColorPicker"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const ConfigProvider: React.FC<ConfigProviderProps> & {\n  /** @private internal Usage. do not use in your production */\n  ConfigContext: typeof ConfigContext;\n  /** @deprecated Please use `ConfigProvider.useConfig().componentSize` instead */\n  SizeContext: typeof SizeContext;\n  config: typeof setGlobalConfig;\n  useConfig: typeof useConfig;\n} = (props) =>"
+        },
+        "source_evidence": {
+          "end_line": 787,
+          "path": "components/config-provider/index.tsx",
+          "start_line": 776
+        },
+        "status": "partial"
+      },
+      "id": "ds.config-provider",
+      "package": "antd",
+      "symbol": "ConfigProvider"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const DatePicker = generatePicker<Dayjs>(…)"
+        },
+        "source_evidence": {
+          "path": "components/date-picker/index.tsx",
+          "start_line": 26,
+          "end_line": 26
+        },
+        "status": "partial"
+      },
+      "id": "ds.date-picker",
+      "package": "antd",
+      "symbol": "DatePicker"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Descriptions = React.forwardRef<DescriptionsRef, DescriptionsProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/descriptions/index.tsx",
+          "start_line": 98,
+          "end_line": 282
+        },
+        "status": "partial"
+      },
+      "id": "ds.descriptions",
+      "package": "antd",
+      "symbol": "Descriptions"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Descriptions.Item = DescriptionsItem;"
+        },
+        "source_evidence": {
+          "path": "components/descriptions/index.tsx",
+          "start_line": 291,
+          "end_line": 291
+        },
+        "status": "partial"
+      },
+      "id": "ds.descriptions.item",
+      "package": "antd",
+      "symbol": "Descriptions.Item"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Divider = React.forwardRef<DividerRef, DividerProps>((props, ref) =>"
+        },
+        "source_evidence": {
+          "end_line": 249,
+          "path": "components/divider/index.tsx",
+          "start_line": 70
+        },
+        "status": "partial"
+      },
+      "id": "ds.divider",
+      "package": "antd",
+      "symbol": "Divider"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Drawer: React.FC<DrawerProps> & {\n  _InternalPanelDoNotUseOrYouWillBeFired: typeof PurePanel;\n} = (props) =>"
+        },
+        "source_evidence": {
+          "end_line": 323,
+          "path": "components/drawer/Drawer.tsx",
+          "start_line": 79
+        },
+        "status": "partial"
+      },
+      "id": "ds.drawer",
+      "package": "antd",
+      "symbol": "Drawer"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Dropdown = React.forwardRef<HTMLElement, DropdownProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/dropdown/dropdown.tsx",
+          "start_line": 117,
+          "end_line": 390
+        },
+        "status": "partial"
+      },
+      "id": "ds.dropdown",
+      "package": "antd",
+      "symbol": "Dropdown"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Dropdown.Button = DropdownButton;"
+        },
+        "source_evidence": {
+          "path": "components/dropdown/index.tsx",
+          "start_line": 12,
+          "end_line": 12
+        },
+        "status": "partial"
+      },
+      "id": "ds.dropdown.button",
+      "package": "antd",
+      "symbol": "Dropdown.Button"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Empty = React.forwardRef<EmptyRef, EmptyProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/empty/index.tsx",
+          "start_line": 63,
+          "end_line": 175
+        },
+        "status": "partial"
+      },
+      "id": "ds.empty",
+      "package": "antd",
+      "symbol": "Empty"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Flex = React.forwardRef<HTMLElement, React.PropsWithChildren<FlexProps>>((props, ref) =>"
+        },
+        "source_evidence": {
+          "end_line": 75,
+          "path": "components/flex/index.tsx",
+          "start_line": 13
+        },
+        "status": "partial"
+      },
+      "id": "ds.flex",
+      "package": "antd",
+      "symbol": "Flex"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const InternalFloatButton = React.forwardRef<FloatButtonElement, FloatButtonProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/float-button/FloatButton.tsx",
+          "start_line": 78,
+          "end_line": 214
+        },
+        "status": "partial"
+      },
+      "id": "ds.float-button",
+      "package": "antd",
+      "symbol": "FloatButton"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Form = React.forwardRef<FormRef, FormProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/form/Form.tsx",
+          "start_line": 303,
+          "end_line": 306
+        },
+        "status": "partial"
+      },
+      "id": "ds.form",
+      "package": "antd",
+      "symbol": "Form"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Form.ErrorList = ErrorList;"
+        },
+        "source_evidence": {
+          "path": "components/form/index.tsx",
+          "start_line": 30,
+          "end_line": 30
+        },
+        "status": "partial"
+      },
+      "id": "ds.form.error-list",
+      "package": "antd",
+      "symbol": "Form.ErrorList"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Form.Item = Item;"
+        },
+        "source_evidence": {
+          "path": "components/form/index.tsx",
+          "start_line": 28,
+          "end_line": 28
+        },
+        "status": "partial"
+      },
+      "id": "ds.form.item",
+      "package": "antd",
+      "symbol": "Form.Item"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Form.List = List;"
+        },
+        "source_evidence": {
+          "path": "components/form/index.tsx",
+          "start_line": 29,
+          "end_line": 29
+        },
+        "status": "partial"
+      },
+      "id": "ds.form.list",
+      "package": "antd",
+      "symbol": "Form.List"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Form.Provider = FormProvider;"
+        },
+        "source_evidence": {
+          "path": "components/form/index.tsx",
+          "start_line": 34,
+          "end_line": 34
+        },
+        "status": "partial"
+      },
+      "id": "ds.form.provider",
+      "package": "antd",
+      "symbol": "Form.Provider"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Image: CompositionImage<ImageProps> = (props) =>"
+        },
+        "source_evidence": {
+          "end_line": 315,
+          "path": "components/image/index.tsx",
+          "start_line": 118
+        },
+        "status": "partial"
+      },
+      "id": "ds.image",
+      "package": "antd",
+      "symbol": "Image"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Image.PreviewGroup = PreviewGroup;"
+        },
+        "source_evidence": {
+          "path": "components/image/index.tsx",
+          "start_line": 319,
+          "end_line": 319
+        },
+        "status": "partial"
+      },
+      "id": "ds.image.preview-group",
+      "package": "antd",
+      "symbol": "Image.PreviewGroup"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Input = forwardRef<InputRef, InputProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/input/Input.tsx",
+          "start_line": 109,
+          "end_line": 330
+        },
+        "status": "partial"
+      },
+      "id": "ds.input",
+      "package": "antd",
+      "symbol": "Input"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const InputNumber = React.forwardRef<RcInputNumberRef, InputNumberProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/input-number/index.tsx",
+          "start_line": 262,
+          "end_line": 345
+        },
+        "status": "partial"
+      },
+      "id": "ds.input-number",
+      "package": "antd",
+      "symbol": "InputNumber"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Input.Group = Group;"
+        },
+        "source_evidence": {
+          "path": "components/input/index.tsx",
+          "start_line": 28,
+          "end_line": 28
+        },
+        "status": "partial"
+      },
+      "id": "ds.input.group",
+      "package": "antd",
+      "symbol": "Input.Group"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Input.OTP = OTP;"
+        },
+        "source_evidence": {
+          "path": "components/input/index.tsx",
+          "start_line": 32,
+          "end_line": 32
+        },
+        "status": "partial"
+      },
+      "id": "ds.input.otp",
+      "package": "antd",
+      "symbol": "Input.OTP"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Input.Password = Password;"
+        },
+        "source_evidence": {
+          "path": "components/input/index.tsx",
+          "start_line": 31,
+          "end_line": 31
+        },
+        "status": "partial"
+      },
+      "id": "ds.input.password",
+      "package": "antd",
+      "symbol": "Input.Password"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Input.Search = Search;"
+        },
+        "source_evidence": {
+          "path": "components/input/index.tsx",
+          "start_line": 29,
+          "end_line": 29
+        },
+        "status": "partial"
+      },
+      "id": "ds.input.search",
+      "package": "antd",
+      "symbol": "Input.Search"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Input.TextArea = TextArea;"
+        },
+        "source_evidence": {
+          "path": "components/input/index.tsx",
+          "start_line": 30,
+          "end_line": 30
+        },
+        "status": "partial"
+      },
+      "id": "ds.input.text-area",
+      "package": "antd",
+      "symbol": "Input.TextArea"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Layout = generator({ tagName: 'div', displayName: 'Layout', })(…)"
+        },
+        "source_evidence": {
+          "path": "components/layout/layout.tsx",
+          "start_line": 141,
+          "end_line": 144
+        },
+        "status": "partial"
+      },
+      "id": "ds.layout",
+      "package": "antd",
+      "symbol": "Layout"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Layout.Content = Content;"
+        },
+        "source_evidence": {
+          "path": "components/layout/index.tsx",
+          "start_line": 22,
+          "end_line": 22
+        },
+        "status": "partial"
+      },
+      "id": "ds.layout.content",
+      "package": "antd",
+      "symbol": "Layout.Content"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Layout.Footer = Footer;"
+        },
+        "source_evidence": {
+          "path": "components/layout/index.tsx",
+          "start_line": 21,
+          "end_line": 21
+        },
+        "status": "partial"
+      },
+      "id": "ds.layout.footer",
+      "package": "antd",
+      "symbol": "Layout.Footer"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Layout.Header = Header;"
+        },
+        "source_evidence": {
+          "path": "components/layout/index.tsx",
+          "start_line": 20,
+          "end_line": 20
+        },
+        "status": "partial"
+      },
+      "id": "ds.layout.header",
+      "package": "antd",
+      "symbol": "Layout.Header"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Layout.Sider = Sider;"
+        },
+        "source_evidence": {
+          "path": "components/layout/index.tsx",
+          "start_line": 23,
+          "end_line": 23
+        },
+        "status": "partial"
+      },
+      "id": "ds.layout.sider",
+      "package": "antd",
+      "symbol": "Layout.Sider"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const ListWithForwardRef = React.forwardRef(…)"
+        },
+        "source_evidence": {
+          "path": "components/list/index.tsx",
+          "start_line": 335,
+          "end_line": 340
+        },
+        "status": "partial"
+      },
+      "id": "ds.list",
+      "package": "antd",
+      "symbol": "List"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "List.Item = Item;"
+        },
+        "source_evidence": {
+          "path": "components/list/index.tsx",
+          "start_line": 352,
+          "end_line": 352
+        },
+        "status": "partial"
+      },
+      "id": "ds.list.item",
+      "package": "antd",
+      "symbol": "List.Item"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Listy = React.forwardRef(…)"
+        },
+        "source_evidence": {
+          "path": "components/listy/index.tsx",
+          "start_line": 118,
+          "end_line": 118
+        },
+        "status": "partial"
+      },
+      "id": "ds.listy",
+      "package": "antd",
+      "symbol": "Listy"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Masonry = React.forwardRef<MasonryRef, MasonryProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/masonry/Masonry.tsx",
+          "start_line": 77,
+          "end_line": 302
+        },
+        "status": "partial"
+      },
+      "id": "ds.masonry",
+      "package": "antd",
+      "symbol": "Masonry"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const InternalMentions = React.forwardRef<MentionsRef, MentionProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/mentions/index.tsx",
+          "start_line": 95,
+          "end_line": 303
+        },
+        "status": "partial"
+      },
+      "id": "ds.mentions",
+      "package": "antd",
+      "symbol": "Mentions"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Mentions.Option = Option;"
+        },
+        "source_evidence": {
+          "path": "components/mentions/index.tsx",
+          "start_line": 317,
+          "end_line": 317
+        },
+        "status": "partial"
+      },
+      "id": "ds.mentions.option",
+      "package": "antd",
+      "symbol": "Mentions.Option"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Menu = forwardRef<MenuRef, MenuProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/menu/index.tsx",
+          "start_line": 75,
+          "end_line": 86
+        },
+        "status": "partial"
+      },
+      "id": "ds.menu",
+      "package": "antd",
+      "symbol": "Menu"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Menu.Divider = MenuDivider;"
+        },
+        "source_evidence": {
+          "path": "components/menu/index.tsx",
+          "start_line": 90,
+          "end_line": 90
+        },
+        "status": "partial"
+      },
+      "id": "ds.menu.divider",
+      "package": "antd",
+      "symbol": "Menu.Divider"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Menu.Item = Item;"
+        },
+        "source_evidence": {
+          "path": "components/menu/index.tsx",
+          "start_line": 88,
+          "end_line": 88
+        },
+        "status": "partial"
+      },
+      "id": "ds.menu.item",
+      "package": "antd",
+      "symbol": "Menu.Item"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Menu.ItemGroup = ItemGroup;"
+        },
+        "source_evidence": {
+          "path": "components/menu/index.tsx",
+          "start_line": 91,
+          "end_line": 91
+        },
+        "status": "partial"
+      },
+      "id": "ds.menu.item-group",
+      "package": "antd",
+      "symbol": "Menu.ItemGroup"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Menu.SubMenu = SubMenu;"
+        },
+        "source_evidence": {
+          "path": "components/menu/index.tsx",
+          "start_line": 89,
+          "end_line": 89
+        },
+        "status": "partial"
+      },
+      "id": "ds.menu.sub-menu",
+      "package": "antd",
+      "symbol": "Menu.SubMenu"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Modal: React.FC<ModalProps> = (props) =>"
+        },
+        "source_evidence": {
+          "path": "components/modal/Modal.tsx",
+          "start_line": 59,
+          "end_line": 333
+        },
+        "status": "partial"
+      },
+      "id": "ds.modal",
+      "package": "antd",
+      "symbol": "Modal"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Pagination: React.FC<PaginationProps> = (props) =>"
+        },
+        "source_evidence": {
+          "end_line": 323,
+          "path": "components/pagination/Pagination.tsx",
+          "start_line": 80
+        },
+        "status": "partial"
+      },
+      "id": "ds.pagination",
+      "package": "antd",
+      "symbol": "Pagination"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const InternalPopconfirm = React.forwardRef<TooltipRef, PopconfirmProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/popconfirm/index.tsx",
+          "start_line": 53,
+          "end_line": 197
+        },
+        "status": "partial"
+      },
+      "id": "ds.popconfirm",
+      "package": "antd",
+      "symbol": "Popconfirm"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const InternalPopover = React.forwardRef<TooltipRef, PopoverProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/popover/index.tsx",
+          "start_line": 40,
+          "end_line": 178
+        },
+        "status": "partial"
+      },
+      "id": "ds.popover",
+      "package": "antd",
+      "symbol": "Popover"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Progress = React.forwardRef<HTMLDivElement, ProgressProps>((props, ref) =>"
+        },
+        "source_evidence": {
+          "end_line": 363,
+          "path": "components/progress/progress.tsx",
+          "start_line": 100
+        },
+        "status": "partial"
+      },
+      "id": "ds.progress",
+      "package": "antd",
+      "symbol": "Progress"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const QRCode = React.forwardRef<QRCodeRef, QRCodeProps>((props, ref) =>"
+        },
+        "source_evidence": {
+          "end_line": 181,
+          "path": "components/qr-code/index.tsx",
+          "start_line": 28
+        },
+        "status": "partial"
+      },
+      "id": "ds.qr-code",
+      "package": "antd",
+      "symbol": "QRCode"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Radio = React.forwardRef<RadioRef, RadioProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/radio/radio.tsx",
+          "start_line": 170,
+          "end_line": 170
+        },
+        "status": "partial"
+      },
+      "id": "ds.radio",
+      "package": "antd",
+      "symbol": "Radio"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Radio.Button = Button;"
+        },
+        "source_evidence": {
+          "path": "components/radio/index.tsx",
+          "start_line": 25,
+          "end_line": 25
+        },
+        "status": "partial"
+      },
+      "id": "ds.radio.button",
+      "package": "antd",
+      "symbol": "Radio.Button"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Radio.Group = Group;"
+        },
+        "source_evidence": {
+          "path": "components/radio/index.tsx",
+          "start_line": 26,
+          "end_line": 26
+        },
+        "status": "partial"
+      },
+      "id": "ds.radio.group",
+      "package": "antd",
+      "symbol": "Radio.Group"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Rate = React.forwardRef<RateRef, RateProps>((props, ref) =>"
+        },
+        "source_evidence": {
+          "end_line": 96,
+          "path": "components/rate/index.tsx",
+          "start_line": 25
+        },
+        "status": "partial"
+      },
+      "id": "ds.rate",
+      "package": "antd",
+      "symbol": "Rate"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Result = React.forwardRef<ResultRef, ResultProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/result/index.tsx",
+          "start_line": 151,
+          "end_line": 258
+        },
+        "status": "partial"
+      },
+      "id": "ds.result",
+      "package": "antd",
+      "symbol": "Result"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Row = React.forwardRef<HTMLDivElement, RowProps>((props, ref) =>"
+        },
+        "source_evidence": {
+          "end_line": 132,
+          "path": "components/grid/row.tsx",
+          "start_line": 66
+        },
+        "status": "partial"
+      },
+      "id": "ds.row",
+      "package": "antd",
+      "symbol": "Row"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const InternalSegmented = React.forwardRef<HTMLDivElement, SegmentedProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/segmented/index.tsx",
+          "start_line": 87,
+          "end_line": 210
+        },
+        "status": "partial"
+      },
+      "id": "ds.segmented",
+      "package": "antd",
+      "symbol": "Segmented"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Select = React.forwardRef(…)"
+        },
+        "source_evidence": {
+          "path": "components/select/index.tsx",
+          "start_line": 509,
+          "end_line": 523
+        },
+        "status": "partial"
+      },
+      "id": "ds.select",
+      "package": "antd",
+      "symbol": "Select"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Select.OptGroup = OptGroup;"
+        },
+        "source_evidence": {
+          "path": "components/select/index.tsx",
+          "start_line": 531,
+          "end_line": 531
+        },
+        "status": "partial"
+      },
+      "id": "ds.select.opt-group",
+      "package": "antd",
+      "symbol": "Select.OptGroup"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Select.Option = Option;"
+        },
+        "source_evidence": {
+          "path": "components/select/index.tsx",
+          "start_line": 530,
+          "end_line": 530
+        },
+        "status": "partial"
+      },
+      "id": "ds.select.option",
+      "package": "antd",
+      "symbol": "Select.Option"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Skeleton = React.forwardRef<SkeletonRef, PropsWithChildren<SkeletonProps>>(…)"
+        },
+        "source_evidence": {
+          "path": "components/skeleton/Skeleton.tsx",
+          "start_line": 123,
+          "end_line": 268
+        },
+        "status": "partial"
+      },
+      "id": "ds.skeleton",
+      "package": "antd",
+      "symbol": "Skeleton"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Skeleton.Avatar = SkeletonAvatar;"
+        },
+        "source_evidence": {
+          "path": "components/skeleton/Skeleton.tsx",
+          "start_line": 271,
+          "end_line": 271
+        },
+        "status": "partial"
+      },
+      "id": "ds.skeleton.avatar",
+      "package": "antd",
+      "symbol": "Skeleton.Avatar"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Skeleton.Button = SkeletonButton;"
+        },
+        "source_evidence": {
+          "path": "components/skeleton/Skeleton.tsx",
+          "start_line": 270,
+          "end_line": 270
+        },
+        "status": "partial"
+      },
+      "id": "ds.skeleton.button",
+      "package": "antd",
+      "symbol": "Skeleton.Button"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Skeleton.Image = SkeletonImage;"
+        },
+        "source_evidence": {
+          "path": "components/skeleton/Skeleton.tsx",
+          "start_line": 273,
+          "end_line": 273
+        },
+        "status": "partial"
+      },
+      "id": "ds.skeleton.image",
+      "package": "antd",
+      "symbol": "Skeleton.Image"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Skeleton.Input = SkeletonInput;"
+        },
+        "source_evidence": {
+          "path": "components/skeleton/Skeleton.tsx",
+          "start_line": 272,
+          "end_line": 272
+        },
+        "status": "partial"
+      },
+      "id": "ds.skeleton.input",
+      "package": "antd",
+      "symbol": "Skeleton.Input"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Skeleton.Node = SkeletonNode;"
+        },
+        "source_evidence": {
+          "path": "components/skeleton/Skeleton.tsx",
+          "start_line": 274,
+          "end_line": 274
+        },
+        "status": "partial"
+      },
+      "id": "ds.skeleton.node",
+      "package": "antd",
+      "symbol": "Skeleton.Node"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Slider = React.forwardRef<SliderRef, SliderSingleProps | SliderRangeProps>((props, ref) =>"
+        },
+        "source_evidence": {
+          "end_line": 419,
+          "path": "components/slider/index.tsx",
+          "start_line": 150
+        },
+        "status": "partial"
+      },
+      "id": "ds.slider",
+      "package": "antd",
+      "symbol": "Slider"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const InternalSpace = React.forwardRef<HTMLDivElement, SpaceProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/space/index.tsx",
+          "start_line": 58,
+          "end_line": 215
+        },
+        "status": "partial"
+      },
+      "id": "ds.space",
+      "package": "antd",
+      "symbol": "Space"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Space.Addon = Addon;"
+        },
+        "source_evidence": {
+          "path": "components/space/index.tsx",
+          "start_line": 225,
+          "end_line": 225
+        },
+        "status": "partial"
+      },
+      "id": "ds.space.addon",
+      "package": "antd",
+      "symbol": "Space.Addon"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Space.Compact = Compact;"
+        },
+        "source_evidence": {
+          "path": "components/space/index.tsx",
+          "start_line": 224,
+          "end_line": 224
+        },
+        "status": "partial"
+      },
+      "id": "ds.space.compact",
+      "package": "antd",
+      "symbol": "Space.Compact"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Spin = React.forwardRef<SpinRef, SpinProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/spin/index.tsx",
+          "start_line": 93,
+          "end_line": 292
+        },
+        "status": "partial"
+      },
+      "id": "ds.spin",
+      "package": "antd",
+      "symbol": "Spin"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Splitter = React.forwardRef(…)"
+        },
+        "source_evidence": {
+          "path": "components/splitter/Splitter.tsx",
+          "start_line": 306,
+          "end_line": 306
+        },
+        "status": "partial"
+      },
+      "id": "ds.splitter",
+      "package": "antd",
+      "symbol": "Splitter"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Splitter.Panel = Panel;"
+        },
+        "source_evidence": {
+          "path": "components/splitter/index.tsx",
+          "start_line": 12,
+          "end_line": 12
+        },
+        "status": "partial"
+      },
+      "id": "ds.splitter.panel",
+      "package": "antd",
+      "symbol": "Splitter.Panel"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Statistic = React.forwardRef<StatisticRef, StatisticProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/statistic/Statistic.tsx",
+          "start_line": 64,
+          "end_line": 209
+        },
+        "status": "partial"
+      },
+      "id": "ds.statistic",
+      "package": "antd",
+      "symbol": "Statistic"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "props type `StepsProps` inherits fields that require type resolution"
+          }
+        ],
+        "signature": {
+          "parameters": [
+            {
+              "name": "prefixCls",
+              "required": false,
+              "type_text": "string"
+            },
+            {
+              "name": "style",
+              "required": false,
+              "type_text": "React.CSSProperties"
+            }
+          ],
+          "type_text": "const Steps = (props: StepsProps) =>"
+        },
+        "source_evidence": {
+          "end_line": 493,
+          "path": "components/steps/index.tsx",
+          "start_line": 150
+        },
+        "status": "partial"
+      },
+      "id": "ds.steps",
+      "package": "antd",
+      "symbol": "Steps"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const InternalSwitch = React.forwardRef<HTMLButtonElement, SwitchProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/switch/index.tsx",
+          "start_line": 72,
+          "end_line": 183
+        },
+        "status": "partial"
+      },
+      "id": "ds.switch",
+      "package": "antd",
+      "symbol": "Switch"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const ForwardTable = React.forwardRef(…)"
+        },
+        "source_evidence": {
+          "path": "components/table/Table.tsx",
+          "start_line": 27,
+          "end_line": 37
+        },
+        "status": "partial"
+      },
+      "id": "ds.table",
+      "package": "antd",
+      "symbol": "Table"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "ForwardTable.Column = Column;"
+        },
+        "source_evidence": {
+          "path": "components/table/Table.tsx",
+          "start_line": 44,
+          "end_line": 44
+        },
+        "status": "partial"
+      },
+      "id": "ds.table.column",
+      "package": "antd",
+      "symbol": "Table.Column"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "ForwardTable.ColumnGroup = ColumnGroup;"
+        },
+        "source_evidence": {
+          "path": "components/table/Table.tsx",
+          "start_line": 45,
+          "end_line": 45
+        },
+        "status": "partial"
+      },
+      "id": "ds.table.column-group",
+      "package": "antd",
+      "symbol": "Table.ColumnGroup"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "ForwardTable.Summary = Summary;"
+        },
+        "source_evidence": {
+          "path": "components/table/Table.tsx",
+          "start_line": 46,
+          "end_line": 46
+        },
+        "status": "partial"
+      },
+      "id": "ds.table.summary",
+      "package": "antd",
+      "symbol": "Table.Summary"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const InternalTabs = React.forwardRef<TabsRef, TabsProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/tabs/index.tsx",
+          "start_line": 109,
+          "end_line": 320
+        },
+        "status": "partial"
+      },
+      "id": "ds.tabs",
+      "package": "antd",
+      "symbol": "Tabs"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Tabs.TabPane = TabPane;"
+        },
+        "source_evidence": {
+          "path": "components/tabs/index.tsx",
+          "start_line": 325,
+          "end_line": 325
+        },
+        "status": "partial"
+      },
+      "id": "ds.tabs.tab-pane",
+      "package": "antd",
+      "symbol": "Tabs.TabPane"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const InternalTag = React.forwardRef<HTMLSpanElement | HTMLAnchorElement, TagProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/tag/index.tsx",
+          "start_line": 67,
+          "end_line": 290
+        },
+        "status": "partial"
+      },
+      "id": "ds.tag",
+      "package": "antd",
+      "symbol": "Tag"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Tag.CheckableTag = CheckableTag;"
+        },
+        "source_evidence": {
+          "path": "components/tag/index.tsx",
+          "start_line": 303,
+          "end_line": 303
+        },
+        "status": "partial"
+      },
+      "id": "ds.tag.checkable-tag",
+      "package": "antd",
+      "symbol": "Tag.CheckableTag"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Tag.CheckableTagGroup = CheckableTagGroup;"
+        },
+        "source_evidence": {
+          "path": "components/tag/index.tsx",
+          "start_line": 304,
+          "end_line": 304
+        },
+        "status": "partial"
+      },
+      "id": "ds.tag.checkable-tag-group",
+      "package": "antd",
+      "symbol": "Tag.CheckableTagGroup"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const TimePicker = React.forwardRef<PickerRef, TimePickerProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/time-picker/index.tsx",
+          "start_line": 94,
+          "end_line": 154
+        },
+        "status": "partial"
+      },
+      "id": "ds.time-picker",
+      "package": "antd",
+      "symbol": "TimePicker"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Timeline: CompoundedComponent = (props) =>"
+        },
+        "source_evidence": {
+          "end_line": 300,
+          "path": "components/timeline/Timeline.tsx",
+          "start_line": 99
+        },
+        "status": "partial"
+      },
+      "id": "ds.timeline",
+      "package": "antd",
+      "symbol": "Timeline"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Timeline.Item = (() => {}) as React.FC<TimelineItemType>;"
+        },
+        "source_evidence": {
+          "path": "components/timeline/Timeline.tsx",
+          "start_line": 302,
+          "end_line": 302
+        },
+        "status": "partial"
+      },
+      "id": "ds.timeline.item",
+      "package": "antd",
+      "symbol": "Timeline.Item"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const InternalTooltip = React.forwardRef<TooltipRef, InternalTooltipProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/tooltip/index.tsx",
+          "start_line": 157,
+          "end_line": 420
+        },
+        "status": "partial"
+      },
+      "id": "ds.tooltip",
+      "package": "antd",
+      "symbol": "Tooltip"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Tooltip.UniqueProvider = UniqueProvider;"
+        },
+        "source_evidence": {
+          "path": "components/tooltip/index.tsx",
+          "start_line": 434,
+          "end_line": 434
+        },
+        "status": "partial"
+      },
+      "id": "ds.tooltip.unique-provider",
+      "package": "antd",
+      "symbol": "Tooltip.UniqueProvider"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Tour: React.FC<TourProps> & { _InternalPanelDoNotUseOrYouWillBeFired: typeof PurePanel } = (\n  props,\n) =>"
+        },
+        "source_evidence": {
+          "end_line": 149,
+          "path": "components/tour/index.tsx",
+          "start_line": 23
+        },
+        "status": "partial"
+      },
+      "id": "ds.tour",
+      "package": "antd",
+      "symbol": "Tour"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Transfer = React.forwardRef(…)"
+        },
+        "source_evidence": {
+          "path": "components/transfer/index.tsx",
+          "start_line": 722,
+          "end_line": 733
+        },
+        "status": "partial"
+      },
+      "id": "ds.transfer",
+      "package": "antd",
+      "symbol": "Transfer"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Transfer.List = Section;"
+        },
+        "source_evidence": {
+          "path": "components/transfer/index.tsx",
+          "start_line": 739,
+          "end_line": 739
+        },
+        "status": "partial"
+      },
+      "id": "ds.transfer.list",
+      "package": "antd",
+      "symbol": "Transfer.List"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Transfer.Operation = Actions;"
+        },
+        "source_evidence": {
+          "path": "components/transfer/index.tsx",
+          "start_line": 741,
+          "end_line": 741
+        },
+        "status": "partial"
+      },
+      "id": "ds.transfer.operation",
+      "package": "antd",
+      "symbol": "Transfer.Operation"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Transfer.Search = Search;"
+        },
+        "source_evidence": {
+          "path": "components/transfer/index.tsx",
+          "start_line": 740,
+          "end_line": 740
+        },
+        "status": "partial"
+      },
+      "id": "ds.transfer.search",
+      "package": "antd",
+      "symbol": "Transfer.Search"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Tree = React.forwardRef<RcTree, TreeProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/tree/Tree.tsx",
+          "start_line": 195,
+          "end_line": 345
+        },
+        "status": "partial"
+      },
+      "id": "ds.tree",
+      "package": "antd",
+      "symbol": "Tree"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const TreeSelectRef = React.forwardRef(…)"
+        },
+        "source_evidence": {
+          "path": "components/tree-select/index.tsx",
+          "start_line": 488,
+          "end_line": 494
+        },
+        "status": "partial"
+      },
+      "id": "ds.tree-select",
+      "package": "antd",
+      "symbol": "TreeSelect"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "TreeSelect.TreeNode = TreeNode;"
+        },
+        "source_evidence": {
+          "path": "components/tree-select/index.tsx",
+          "start_line": 513,
+          "end_line": 513
+        },
+        "status": "partial"
+      },
+      "id": "ds.tree-select.tree-node",
+      "package": "antd",
+      "symbol": "TreeSelect.TreeNode"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Tree.DirectoryTree = DirectoryTree;"
+        },
+        "source_evidence": {
+          "path": "components/tree/index.tsx",
+          "start_line": 42,
+          "end_line": 42
+        },
+        "status": "partial"
+      },
+      "id": "ds.tree.directory-tree",
+      "package": "antd",
+      "symbol": "Tree.DirectoryTree"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Tree.TreeNode = TreeNode;"
+        },
+        "source_evidence": {
+          "path": "components/tree/index.tsx",
+          "start_line": 43,
+          "end_line": 43
+        },
+        "status": "partial"
+      },
+      "id": "ds.tree.tree-node",
+      "package": "antd",
+      "symbol": "Tree.TreeNode"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Typography = React.forwardRef<HTMLElement, TypographyProps<keyof JSX.IntrinsicElements>>(…)"
+        },
+        "source_evidence": {
+          "path": "components/typography/Typography.tsx",
+          "start_line": 72,
+          "end_line": 99
+        },
+        "status": "partial"
+      },
+      "id": "ds.typography",
+      "package": "antd",
+      "symbol": "Typography"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Typography.Link = Link;"
+        },
+        "source_evidence": {
+          "path": "components/typography/index.tsx",
+          "start_line": 18,
+          "end_line": 18
+        },
+        "status": "partial"
+      },
+      "id": "ds.typography.link",
+      "package": "antd",
+      "symbol": "Typography.Link"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Typography.Paragraph = Paragraph;"
+        },
+        "source_evidence": {
+          "path": "components/typography/index.tsx",
+          "start_line": 20,
+          "end_line": 20
+        },
+        "status": "partial"
+      },
+      "id": "ds.typography.paragraph",
+      "package": "antd",
+      "symbol": "Typography.Paragraph"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Typography.Text = Text;"
+        },
+        "source_evidence": {
+          "path": "components/typography/index.tsx",
+          "start_line": 17,
+          "end_line": 17
+        },
+        "status": "partial"
+      },
+      "id": "ds.typography.text",
+      "package": "antd",
+      "symbol": "Typography.Text"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Typography.Title = Title;"
+        },
+        "source_evidence": {
+          "path": "components/typography/index.tsx",
+          "start_line": 19,
+          "end_line": 19
+        },
+        "status": "partial"
+      },
+      "id": "ds.typography.title",
+      "package": "antd",
+      "symbol": "Typography.Title"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "const Upload = React.forwardRef<UploadRef, UploadProps>(…)"
+        },
+        "source_evidence": {
+          "path": "components/upload/Upload.tsx",
+          "start_line": 547,
+          "end_line": 547
+        },
+        "status": "partial"
+      },
+      "id": "ds.upload",
+      "package": "antd",
+      "symbol": "Upload"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "Full props require resolving the component declaration and its upstream types"
+          }
+        ],
+        "signature": {
+          "type_text": "Upload.Dragger = Dragger;"
+        },
+        "source_evidence": {
+          "path": "components/upload/index.tsx",
+          "start_line": 26,
+          "end_line": 26
+        },
+        "status": "partial"
+      },
+      "id": "ds.upload.dragger",
+      "package": "antd",
+      "symbol": "Upload.Dragger"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Watermark = React.forwardRef<WatermarkRef, WatermarkProps>((props, ref) =>"
+        },
+        "source_evidence": {
+          "end_line": 356,
+          "path": "components/watermark/index.tsx",
+          "start_line": 74
+        },
+        "status": "partial"
+      },
+      "id": "ds.watermark",
+      "package": "antd",
+      "symbol": "Watermark"
+    }
+  ],
+  "schema_version": 1
+}
