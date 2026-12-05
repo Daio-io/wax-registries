@@ -207,6 +207,42 @@
         "Base UI, alternative import aliases, and base colours other than neutral",
         "Dark-mode values; tokens record the light :root values"
       ]
+    },
+    {
+      "id": "swiftuix",
+      "name": "SwiftUIX",
+      "revision": 1,
+      "subdir": "systems/swiftuix/releases/0.3.2",
+      "minimum_wax_version": "0.12.0-alpha1",
+      "definition": {
+        "path": ".wax/wax.config.json",
+        "sha256": "fc5d7e61002be33445ebde8253bb31e2405f9d5e4428bbbdaa33b5837736de18"
+      },
+      "registries": {
+        "swift": {
+          "path": ".wax/registries/swift.json",
+          "sha256": "692dcd8b806f7691ffd4125f65fccad125bf51591569e4c8902820ce71b705b4"
+        }
+      },
+      "provenance": {
+        "path": "provenance.json",
+        "sha256": "9a5be701820393fa4d95fd5c6499f50417c387c0c4cc3624dc2e4002b0ad1723"
+      },
+      "upstream": [
+        {
+          "source": "https://github.com/SwiftUIX/SwiftUIX",
+          "version": "0.3.2"
+        }
+      ],
+      "coverage": [
+        "53 SwiftUIX views from source discovery and 11 source-reviewed public views backed by platform controls",
+        "Module-qualified matching for import SwiftUIX"
+      ],
+      "gaps": [
+        "Unqualified calls with multiple whole-module imports are reported as candidates",
+        "The Swift pack reports partial parses in 20 source files, which may limit coverage",
+        "Initializer signatures for the source-reviewed additions, extension-only modifiers, and the _SwiftUIX support target are outside this snapshot"
+      ]
     }
   ]
 }
