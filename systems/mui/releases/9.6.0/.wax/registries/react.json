@@ -1,0 +1,3049 @@
+{
+  "components": [
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Accordion = React.forwardRef(function Accordion(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 242,
+          "path": "packages/mui-material/src/Accordion/Accordion.js",
+          "start_line": 142
+        },
+        "status": "partial"
+      },
+      "id": "ds.accordion",
+      "package": "@mui/material",
+      "symbol": "Accordion"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const AccordionActions = React.forwardRef(function AccordionActions(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 60,
+          "path": "packages/mui-material/src/AccordionActions/AccordionActions.js",
+          "start_line": 45
+        },
+        "status": "partial"
+      },
+      "id": "ds.accordion-actions",
+      "package": "@mui/material",
+      "symbol": "AccordionActions"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const AccordionDetails = React.forwardRef(function AccordionDetails(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 44,
+          "path": "packages/mui-material/src/AccordionDetails/AccordionDetails.js",
+          "start_line": 30
+        },
+        "status": "partial"
+      },
+      "id": "ds.accordion-details",
+      "package": "@mui/material",
+      "symbol": "AccordionDetails"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const AccordionSummary = React.forwardRef(function AccordionSummary(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 195,
+          "path": "packages/mui-material/src/AccordionSummary/AccordionSummary.js",
+          "start_line": 109
+        },
+        "status": "partial"
+      },
+      "id": "ds.accordion-summary",
+      "package": "@mui/material",
+      "symbol": "AccordionSummary"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Alert = React.forwardRef(function Alert(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 262,
+          "path": "packages/mui-material/src/Alert/Alert.js",
+          "start_line": 154
+        },
+        "status": "partial"
+      },
+      "id": "ds.alert",
+      "package": "@mui/material",
+      "symbol": "Alert"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const AlertTitle = React.forwardRef(function AlertTitle(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 55,
+          "path": "packages/mui-material/src/AlertTitle/AlertTitle.js",
+          "start_line": 34
+        },
+        "status": "partial"
+      },
+      "id": "ds.alert-title",
+      "package": "@mui/material",
+      "symbol": "AlertTitle"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const AppBar = React.forwardRef(function AppBar(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 210,
+          "path": "packages/mui-material/src/AppBar/AppBar.js",
+          "start_line": 174
+        },
+        "status": "partial"
+      },
+      "id": "ds.app-bar",
+      "package": "@mui/material",
+      "symbol": "AppBar"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Autocomplete = React.forwardRef(function Autocomplete(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 873,
+          "path": "packages/mui-material/src/Autocomplete/Autocomplete.js",
+          "start_line": 428
+        },
+        "status": "partial"
+      },
+      "id": "ds.autocomplete",
+      "package": "@mui/material",
+      "symbol": "Autocomplete"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Avatar = React.forwardRef(function Avatar(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 233,
+          "path": "packages/mui-material/src/Avatar/Avatar.js",
+          "start_line": 150
+        },
+        "status": "partial"
+      },
+      "id": "ds.avatar",
+      "package": "@mui/material",
+      "symbol": "Avatar"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const AvatarGroup = React.forwardRef(function AvatarGroup(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 159,
+          "path": "packages/mui-material/src/AvatarGroup/AvatarGroup.js",
+          "start_line": 52
+        },
+        "status": "partial"
+      },
+      "id": "ds.avatar-group",
+      "package": "@mui/material",
+      "symbol": "AvatarGroup"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Backdrop = React.forwardRef(function Backdrop(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 99,
+          "path": "packages/mui-material/src/Backdrop/Backdrop.js",
+          "start_line": 51
+        },
+        "status": "partial"
+      },
+      "id": "ds.backdrop",
+      "package": "@mui/material",
+      "symbol": "Backdrop"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Badge = React.forwardRef(function Badge(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 258,
+          "path": "packages/mui-material/src/Badge/Badge.js",
+          "start_line": 145
+        },
+        "status": "partial"
+      },
+      "id": "ds.badge",
+      "package": "@mui/material",
+      "symbol": "Badge"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const BottomNavigation = React.forwardRef(function BottomNavigation(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 89,
+          "path": "packages/mui-material/src/BottomNavigation/BottomNavigation.js",
+          "start_line": 34
+        },
+        "status": "partial"
+      },
+      "id": "ds.bottom-navigation",
+      "package": "@mui/material",
+      "symbol": "BottomNavigation"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const BottomNavigationAction = React.forwardRef(function BottomNavigationAction(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 168,
+          "path": "packages/mui-material/src/BottomNavigationAction/BottomNavigationAction.js",
+          "start_line": 98
+        },
+        "status": "partial"
+      },
+      "id": "ds.bottom-navigation-action",
+      "package": "@mui/material",
+      "symbol": "BottomNavigationAction"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature",
+            "reason": "the React pack did not extract the component from this public re-export"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 52,
+          "path": "packages/mui-material/src/index.js",
+          "start_line": 52
+        },
+        "status": "partial"
+      },
+      "id": "ds.box",
+      "package": "@mui/material",
+      "symbol": "Box"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Breadcrumbs = React.forwardRef(function Breadcrumbs(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 200,
+          "path": "packages/mui-material/src/Breadcrumbs/Breadcrumbs.js",
+          "start_line": 79
+        },
+        "status": "partial"
+      },
+      "id": "ds.breadcrumbs",
+      "package": "@mui/material",
+      "symbol": "Breadcrumbs"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Button = React.forwardRef(function Button(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 613,
+          "path": "packages/mui-material/src/Button/Button.js",
+          "start_line": 501
+        },
+        "status": "partial"
+      },
+      "id": "ds.button",
+      "package": "@mui/material",
+      "symbol": "Button"
+    },
+    {
+      "details": {
+        "documentation": "`ButtonBase` contains as few styles as possible.\nIt aims to be a simple building block for creating a button.\nIt contains a load of style reset and some focus/ripple logic.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const ButtonBase = React.forwardRef(function ButtonBase(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 322,
+          "path": "packages/mui-material/src/ButtonBase/ButtonBase.js",
+          "start_line": 88
+        },
+        "status": "partial"
+      },
+      "id": "ds.button-base",
+      "package": "@mui/material",
+      "symbol": "ButtonBase"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const ButtonGroup = React.forwardRef(function ButtonGroup(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 350,
+          "path": "packages/mui-material/src/ButtonGroup/ButtonGroup.js",
+          "start_line": 249
+        },
+        "status": "partial"
+      },
+      "id": "ds.button-group",
+      "package": "@mui/material",
+      "symbol": "ButtonGroup"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Card = React.forwardRef(function Card(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 50,
+          "path": "packages/mui-material/src/Card/Card.js",
+          "start_line": 29
+        },
+        "status": "partial"
+      },
+      "id": "ds.card",
+      "package": "@mui/material",
+      "symbol": "Card"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const CardActionArea = React.forwardRef(function CardActionArea(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 120,
+          "path": "packages/mui-material/src/CardActionArea/CardActionArea.js",
+          "start_line": 72
+        },
+        "status": "partial"
+      },
+      "id": "ds.card-action-area",
+      "package": "@mui/material",
+      "symbol": "CardActionArea"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const CardActions = React.forwardRef(function CardActions(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 64,
+          "path": "packages/mui-material/src/CardActions/CardActions.js",
+          "start_line": 44
+        },
+        "status": "partial"
+      },
+      "id": "ds.card-actions",
+      "package": "@mui/material",
+      "symbol": "CardActions"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const CardContent = React.forwardRef(function CardContent(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 51,
+          "path": "packages/mui-material/src/CardContent/CardContent.js",
+          "start_line": 30
+        },
+        "status": "partial"
+      },
+      "id": "ds.card-content",
+      "package": "@mui/material",
+      "symbol": "CardContent"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const CardHeader = React.forwardRef(function CardHeader(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 177,
+          "path": "packages/mui-material/src/CardHeader/CardHeader.js",
+          "start_line": 76
+        },
+        "status": "partial"
+      },
+      "id": "ds.card-header",
+      "package": "@mui/material",
+      "symbol": "CardHeader"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const CardMedia = React.forwardRef(function CardMedia(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 85,
+          "path": "packages/mui-material/src/CardMedia/CardMedia.js",
+          "start_line": 54
+        },
+        "status": "partial"
+      },
+      "id": "ds.card-media",
+      "package": "@mui/material",
+      "symbol": "CardMedia"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Checkbox = React.forwardRef(function Checkbox(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 204,
+          "path": "packages/mui-material/src/Checkbox/Checkbox.js",
+          "start_line": 124
+        },
+        "status": "partial"
+      },
+      "id": "ds.checkbox",
+      "package": "@mui/material",
+      "symbol": "Checkbox"
+    },
+    {
+      "details": {
+        "documentation": "Chips represent complex entities in small blocks, such as a contact.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Chip = React.forwardRef(function Chip(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 557,
+          "path": "packages/mui-material/src/Chip/Chip.js",
+          "start_line": 379
+        },
+        "status": "partial"
+      },
+      "id": "ds.chip",
+      "package": "@mui/material",
+      "symbol": "Chip"
+    },
+    {
+      "details": {
+        "documentation": "## ARIA\nIf the progress bar is describing the loading progress of a particular region of a page,\nyou should use `aria-describedby` to point to the progress bar, and set the `aria-busy`\nattribute to `true` on that region until it has finished loading.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const CircularProgress = React.forwardRef(function CircularProgress(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 338,
+          "path": "packages/mui-material/src/CircularProgress/CircularProgress.js",
+          "start_line": 223
+        },
+        "status": "partial"
+      },
+      "id": "ds.circular-progress",
+      "package": "@mui/material",
+      "symbol": "CircularProgress"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature",
+            "reason": "the React pack did not extract the component from this public re-export"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 94,
+          "path": "packages/mui-material/src/index.js",
+          "start_line": 94
+        },
+        "status": "partial"
+      },
+      "id": "ds.click-away-listener",
+      "package": "@mui/material",
+      "symbol": "ClickAwayListener"
+    },
+    {
+      "details": {
+        "documentation": "The Collapse transition is used by the\n[Vertical Stepper](/material-ui/react-stepper/#vertical-stepper) StepContent component.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Collapse = React.forwardRef(function Collapse(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 371,
+          "path": "packages/mui-material/src/Collapse/Collapse.js",
+          "start_line": 137
+        },
+        "status": "partial"
+      },
+      "id": "ds.collapse",
+      "package": "@mui/material",
+      "symbol": "Collapse"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature",
+            "reason": "the React pack did not extract the component from this public re-export"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 100,
+          "path": "packages/mui-material/src/index.js",
+          "start_line": 100
+        },
+        "status": "partial"
+      },
+      "id": "ds.container",
+      "package": "@mui/material",
+      "symbol": "Container"
+    },
+    {
+      "details": {
+        "documentation": "Kickstart an elegant, consistent, and simple baseline to build upon.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "function CssBaseline(inProps)"
+        },
+        "source_evidence": {
+          "end_line": 140,
+          "path": "packages/mui-material/src/CssBaseline/CssBaseline.js",
+          "start_line": 124
+        },
+        "status": "partial"
+      },
+      "id": "ds.css-baseline",
+      "package": "@mui/material",
+      "symbol": "CssBaseline"
+    },
+    {
+      "details": {
+        "documentation": "Dialogs are overlaid modal paper based components with a backdrop.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Dialog = React.forwardRef(function Dialog(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 377,
+          "path": "packages/mui-material/src/Dialog/Dialog.js",
+          "start_line": 225
+        },
+        "status": "partial"
+      },
+      "id": "ds.dialog",
+      "package": "@mui/material",
+      "symbol": "Dialog"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const DialogActions = React.forwardRef(function DialogActions(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 64,
+          "path": "packages/mui-material/src/DialogActions/DialogActions.js",
+          "start_line": 46
+        },
+        "status": "partial"
+      },
+      "id": "ds.dialog-actions",
+      "package": "@mui/material",
+      "symbol": "DialogActions"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const DialogContent = React.forwardRef(function DialogContent(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 79,
+          "path": "packages/mui-material/src/DialogContent/DialogContent.js",
+          "start_line": 61
+        },
+        "status": "partial"
+      },
+      "id": "ds.dialog-content",
+      "package": "@mui/material",
+      "symbol": "DialogContent"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const DialogContentText = React.forwardRef(function DialogContentText(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 50,
+          "path": "packages/mui-material/src/DialogContentText/DialogContentText.js",
+          "start_line": 33
+        },
+        "status": "partial"
+      },
+      "id": "ds.dialog-content-text",
+      "package": "@mui/material",
+      "symbol": "DialogContentText"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const DialogTitle = React.forwardRef(function DialogTitle(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 53,
+          "path": "packages/mui-material/src/DialogTitle/DialogTitle.js",
+          "start_line": 30
+        },
+        "status": "partial"
+      },
+      "id": "ds.dialog-title",
+      "package": "@mui/material",
+      "symbol": "DialogTitle"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Divider = React.forwardRef(function Divider(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 259,
+          "path": "packages/mui-material/src/Divider/Divider.js",
+          "start_line": 210
+        },
+        "status": "partial"
+      },
+      "id": "ds.divider",
+      "package": "@mui/material",
+      "symbol": "Divider"
+    },
+    {
+      "details": {
+        "documentation": "The props of the [Modal](/material-ui/api/modal/) component are available\nwhen `variant=\"temporary\"` is set.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Drawer = React.forwardRef(function Drawer(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 324,
+          "path": "packages/mui-material/src/Drawer/Drawer.js",
+          "start_line": 178
+        },
+        "status": "partial"
+      },
+      "id": "ds.drawer",
+      "package": "@mui/material",
+      "symbol": "Drawer"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "props type shape is not a local type reference or inline object type"
+          }
+        ],
+        "signature": {
+          "type_text": "function Experimental_CssVarsProvider(props: any)"
+        },
+        "source_evidence": {
+          "end_line": 60,
+          "path": "packages/mui-material/src/styles/ThemeProviderWithVars.tsx",
+          "start_line": 43
+        },
+        "status": "partial"
+      },
+      "id": "ds.experimental-css-vars-provider",
+      "package": "@mui/material",
+      "symbol": "Experimental_CssVarsProvider"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Fab = React.forwardRef(function Fab(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 216,
+          "path": "packages/mui-material/src/Fab/Fab.js",
+          "start_line": 170
+        },
+        "status": "partial"
+      },
+      "id": "ds.fab",
+      "package": "@mui/material",
+      "symbol": "Fab"
+    },
+    {
+      "details": {
+        "documentation": "The Fade transition is used by the [Modal](/material-ui/react-modal/) component.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Fade = React.forwardRef(function Fade(props, ref)"
+        },
+        "source_evidence": {
+          "end_line": 167,
+          "path": "packages/mui-material/src/Fade/Fade.js",
+          "start_line": 29
+        },
+        "status": "partial"
+      },
+      "id": "ds.fade",
+      "package": "@mui/material",
+      "symbol": "Fade"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const FilledInput = React.forwardRef(function FilledInput(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 332,
+          "path": "packages/mui-material/src/FilledInput/FilledInput.js",
+          "start_line": 283
+        },
+        "status": "partial"
+      },
+      "id": "ds.filled-input",
+      "package": "@mui/material",
+      "symbol": "FilledInput"
+    },
+    {
+      "details": {
+        "documentation": "Provides context such as filled/focused/error/required for form inputs.\nRelying on the context provides high flexibility and ensures that the state always stays\nconsistent across the children of the `FormControl`.\nThis context is used by the following components:\n- FormLabel\n- FormHelperText\n- Input\n- InputLabel\nYou can find one composition example below and more going to [the demos](/material-ui/react-text-field/#components).\n```jsx\n<FormControl>\n<InputLabel htmlFor=\"my-input\">Email address</InputLabel>\n<Input id=\"my-input\" aria-describedby=\"my-helper-text\" />\n<FormHelperText id=\"my-helper-text\">We'll never share your email.</FormHelperText>\n</FormControl>\n```\n⚠️ Only one `InputBase` can be used within a FormControl because it creates visual inconsistencies.\nFor instance, only one input can be focused at the same time, the state shouldn't be shared.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const FormControl = React.forwardRef(function FormControl(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 258,
+          "path": "packages/mui-material/src/FormControl/FormControl.js",
+          "start_line": 93
+        },
+        "status": "partial"
+      },
+      "id": "ds.form-control",
+      "package": "@mui/material",
+      "symbol": "FormControl"
+    },
+    {
+      "details": {
+        "documentation": "Drop-in replacement of the `Radio`, `Switch` and `Checkbox` component.\nUse this component if you want to display an extra label.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const FormControlLabel = React.forwardRef(function FormControlLabel(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 202,
+          "path": "packages/mui-material/src/FormControlLabel/FormControlLabel.js",
+          "start_line": 110
+        },
+        "status": "partial"
+      },
+      "id": "ds.form-control-label",
+      "package": "@mui/material",
+      "symbol": "FormControlLabel"
+    },
+    {
+      "details": {
+        "documentation": "`FormGroup` wraps controls such as `Checkbox` and `Switch`.\nIt provides compact row layout.\nFor the `Radio`, you should be using the `RadioGroup` component instead of this one.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const FormGroup = React.forwardRef(function FormGroup(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 71,
+          "path": "packages/mui-material/src/FormGroup/FormGroup.js",
+          "start_line": 48
+        },
+        "status": "partial"
+      },
+      "id": "ds.form-group",
+      "package": "@mui/material",
+      "symbol": "FormGroup"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const FormHelperText = React.forwardRef(function FormHelperText(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 136,
+          "path": "packages/mui-material/src/FormHelperText/FormHelperText.js",
+          "start_line": 79
+        },
+        "status": "partial"
+      },
+      "id": "ds.form-helper-text",
+      "package": "@mui/material",
+      "symbol": "FormHelperText"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const FormLabel = React.forwardRef(function FormLabel(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 136,
+          "path": "packages/mui-material/src/FormLabel/FormLabel.js",
+          "start_line": 87
+        },
+        "status": "partial"
+      },
+      "id": "ds.form-label",
+      "package": "@mui/material",
+      "symbol": "FormLabel"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "function GlobalStyles(props)"
+        },
+        "source_evidence": {
+          "end_line": 9,
+          "path": "packages/mui-material/src/GlobalStyles/GlobalStyles.js",
+          "start_line": 7
+        },
+        "status": "partial"
+      },
+      "id": "ds.global-styles",
+      "package": "@mui/material",
+      "symbol": "GlobalStyles"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature",
+            "reason": "the React pack did not extract the component from this public re-export"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 154,
+          "path": "packages/mui-material/src/index.js",
+          "start_line": 154
+        },
+        "status": "partial"
+      },
+      "id": "ds.grid",
+      "package": "@mui/material",
+      "symbol": "Grid"
+    },
+    {
+      "details": {
+        "documentation": "The Grow transition is used by the [Tooltip](/material-ui/react-tooltip/) and\n[Popover](/material-ui/react-popover/) components.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Grow = React.forwardRef(function Grow(props, ref)"
+        },
+        "source_evidence": {
+          "end_line": 217,
+          "path": "packages/mui-material/src/Grow/Grow.js",
+          "start_line": 34
+        },
+        "status": "partial"
+      },
+      "id": "ds.grow",
+      "package": "@mui/material",
+      "symbol": "Grow"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Icon = React.forwardRef(function Icon(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 157,
+          "path": "packages/mui-material/src/Icon/Icon.js",
+          "start_line": 119
+        },
+        "status": "partial"
+      },
+      "id": "ds.icon",
+      "package": "@mui/material",
+      "symbol": "Icon"
+    },
+    {
+      "details": {
+        "documentation": "Refer to the [Icons](/material-ui/icons/) section of the documentation\nregarding the available icon options.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const IconButton = React.forwardRef(function IconButton(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 225,
+          "path": "packages/mui-material/src/IconButton/IconButton.js",
+          "start_line": 168
+        },
+        "status": "partial"
+      },
+      "id": "ds.icon-button",
+      "package": "@mui/material",
+      "symbol": "IconButton"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const ImageList = React.forwardRef(function ImageList(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 93,
+          "path": "packages/mui-material/src/ImageList/ImageList.js",
+          "start_line": 49
+        },
+        "status": "partial"
+      },
+      "id": "ds.image-list",
+      "package": "@mui/material",
+      "symbol": "ImageList"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const ImageListItem = React.forwardRef(function ImageListItem(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 155,
+          "path": "packages/mui-material/src/ImageListItem/ImageListItem.js",
+          "start_line": 83
+        },
+        "status": "partial"
+      },
+      "id": "ds.image-list-item",
+      "package": "@mui/material",
+      "symbol": "ImageListItem"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const ImageListItemBar = React.forwardRef(function ImageListItemBar(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 205,
+          "path": "packages/mui-material/src/ImageListItemBar/ImageListItemBar.js",
+          "start_line": 163
+        },
+        "status": "partial"
+      },
+      "id": "ds.image-list-item-bar",
+      "package": "@mui/material",
+      "symbol": "ImageListItemBar"
+    },
+    {
+      "details": {
+        "documentation": "Demos:\n- [InitColorSchemeScript](https://mui.com/material-ui/react-init-color-scheme-script/)\nAPI:\n- [InitColorSchemeScript API](https://mui.com/material-ui/api/init-color-scheme-script/)",
+        "signature": {
+          "parameters": [
+            {
+              "description": "The default mode when the storage is empty (user's first visit).",
+              "name": "defaultMode",
+              "required": false,
+              "type_text": "'system' | 'light' | 'dark' | undefined"
+            },
+            {
+              "description": "The default color scheme to be used in light mode.",
+              "name": "defaultLightColorScheme",
+              "required": false,
+              "type_text": "string | undefined"
+            },
+            {
+              "description": "The default color scheme to be used in dark mode.",
+              "name": "defaultDarkColorScheme",
+              "required": false,
+              "type_text": "string | undefined"
+            },
+            {
+              "description": "The node (provided as string) used to attach the color-scheme attribute.\nRequires a static value, do not derive from user input.",
+              "name": "colorSchemeNode",
+              "required": false,
+              "type_text": "string | undefined"
+            },
+            {
+              "description": "localStorage key used to store `mode`.",
+              "name": "modeStorageKey",
+              "required": false,
+              "type_text": "string | undefined"
+            },
+            {
+              "description": "localStorage key used to store `colorScheme`.",
+              "name": "colorSchemeStorageKey",
+              "required": false,
+              "type_text": "string | undefined"
+            },
+            {
+              "description": "DOM attribute for applying a color scheme.",
+              "name": "attribute",
+              "required": false,
+              "type_text": "'class' | 'data' | string | undefined"
+            },
+            {
+              "description": "Nonce string to pass to the inline script for CSP headers.",
+              "name": "nonce",
+              "required": false,
+              "type_text": "string | undefined"
+            }
+          ],
+          "type_text": "function InitColorSchemeScript(props: InitColorSchemeScriptProps)"
+        },
+        "source_evidence": {
+          "end_line": 90,
+          "path": "packages/mui-material/src/InitColorSchemeScript/InitColorSchemeScript.tsx",
+          "start_line": 67
+        },
+        "status": "complete"
+      },
+      "id": "ds.init-color-scheme-script",
+      "package": "@mui/material",
+      "symbol": "InitColorSchemeScript"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Input = React.forwardRef(function Input(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 191,
+          "path": "packages/mui-material/src/Input/Input.js",
+          "start_line": 151
+        },
+        "status": "partial"
+      },
+      "id": "ds.input",
+      "package": "@mui/material",
+      "symbol": "Input"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const InputAdornment = React.forwardRef(function InputAdornment(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 162,
+          "path": "packages/mui-material/src/InputAdornment/InputAdornment.js",
+          "start_line": 93
+        },
+        "status": "partial"
+      },
+      "id": "ds.input-adornment",
+      "package": "@mui/material",
+      "symbol": "InputAdornment"
+    },
+    {
+      "details": {
+        "documentation": "`InputBase` contains as few styles as possible.\nIt aims to be a simple building block for creating an input.\nIt contains a load of style reset and some state logic.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const InputBase = React.forwardRef(function InputBase(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 634,
+          "path": "packages/mui-material/src/InputBase/InputBase.js",
+          "start_line": 268
+        },
+        "status": "partial"
+      },
+      "id": "ds.input-base",
+      "package": "@mui/material",
+      "symbol": "InputBase"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const InputLabel = React.forwardRef(function InputLabel(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 220,
+          "path": "packages/mui-material/src/InputLabel/InputLabel.js",
+          "start_line": 176
+        },
+        "status": "partial"
+      },
+      "id": "ds.input-label",
+      "package": "@mui/material",
+      "symbol": "InputLabel"
+    },
+    {
+      "details": {
+        "documentation": "## ARIA\nIf the progress bar is describing the loading progress of a particular region of a page,\nyou should use `aria-describedby` to point to the progress bar, and set the `aria-busy`\nattribute to `true` on that region until it has finished loading.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const LinearProgress = React.forwardRef(function LinearProgress(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 547,
+          "path": "packages/mui-material/src/LinearProgress/LinearProgress.js",
+          "start_line": 421
+        },
+        "status": "partial"
+      },
+      "id": "ds.linear-progress",
+      "package": "@mui/material",
+      "symbol": "LinearProgress"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Link = React.forwardRef(function Link(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 245,
+          "path": "packages/mui-material/src/Link/Link.js",
+          "start_line": 170
+        },
+        "status": "partial"
+      },
+      "id": "ds.link",
+      "package": "@mui/material",
+      "symbol": "Link"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const List = React.forwardRef(function List(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 94,
+          "path": "packages/mui-material/src/List/List.js",
+          "start_line": 57
+        },
+        "status": "partial"
+      },
+      "id": "ds.list",
+      "package": "@mui/material",
+      "symbol": "List"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const ListItem = React.forwardRef(function ListItem(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 213,
+          "path": "packages/mui-material/src/ListItem/ListItem.js",
+          "start_line": 139
+        },
+        "status": "partial"
+      },
+      "id": "ds.list-item",
+      "package": "@mui/material",
+      "symbol": "ListItem"
+    },
+    {
+      "details": {
+        "documentation": "A simple wrapper to apply `List` styles to an `Avatar`.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const ListItemAvatar = React.forwardRef(function ListItemAvatar(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 66,
+          "path": "packages/mui-material/src/ListItemAvatar/ListItemAvatar.js",
+          "start_line": 47
+        },
+        "status": "partial"
+      },
+      "id": "ds.list-item-avatar",
+      "package": "@mui/material",
+      "symbol": "ListItemAvatar"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const ListItemButton = React.forwardRef(function ListItemButton(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 224,
+          "path": "packages/mui-material/src/ListItemButton/ListItemButton.js",
+          "start_line": 151
+        },
+        "status": "partial"
+      },
+      "id": "ds.list-item-button",
+      "package": "@mui/material",
+      "symbol": "ListItemButton"
+    },
+    {
+      "details": {
+        "documentation": "A simple wrapper to apply `List` styles to an `Icon` or `SvgIcon`.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const ListItemIcon = React.forwardRef(function ListItemIcon(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 71,
+          "path": "packages/mui-material/src/ListItemIcon/ListItemIcon.js",
+          "start_line": 52
+        },
+        "status": "partial"
+      },
+      "id": "ds.list-item-icon",
+      "package": "@mui/material",
+      "symbol": "ListItemIcon"
+    },
+    {
+      "details": {
+        "documentation": "Must be used as the last child of ListItem to function properly.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const ListItemSecondaryAction = React.forwardRef(function ListItemSecondaryAction(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 63,
+          "path": "packages/mui-material/src/ListItemSecondaryAction/ListItemSecondaryAction.js",
+          "start_line": 47
+        },
+        "status": "partial"
+      },
+      "id": "ds.list-item-secondary-action",
+      "package": "@mui/material",
+      "symbol": "ListItemSecondaryAction"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const ListItemText = React.forwardRef(function ListItemText(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 153,
+          "path": "packages/mui-material/src/ListItemText/ListItemText.js",
+          "start_line": 69
+        },
+        "status": "partial"
+      },
+      "id": "ds.list-item-text",
+      "package": "@mui/material",
+      "symbol": "ListItemText"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const ListSubheader = React.forwardRef(function ListSubheader(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 126,
+          "path": "packages/mui-material/src/ListSubheader/ListSubheader.js",
+          "start_line": 94
+        },
+        "status": "partial"
+      },
+      "id": "ds.list-subheader",
+      "package": "@mui/material",
+      "symbol": "ListSubheader"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Menu = React.forwardRef(function Menu(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 214,
+          "path": "packages/mui-material/src/Menu/Menu.js",
+          "start_line": 64
+        },
+        "status": "partial"
+      },
+      "id": "ds.menu",
+      "package": "@mui/material",
+      "symbol": "Menu"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const MenuItem = React.forwardRef(function MenuItem(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 280,
+          "path": "packages/mui-material/src/MenuItem/MenuItem.js",
+          "start_line": 174
+        },
+        "status": "partial"
+      },
+      "id": "ds.menu-item",
+      "package": "@mui/material",
+      "symbol": "MenuItem"
+    },
+    {
+      "details": {
+        "documentation": "A permanently displayed menu following https://www.w3.org/WAI/ARIA/apg/patterns/menu-button/.\nIt's exposed to help customization of the [`Menu`](/material-ui/api/menu/) component if you\nuse it separately you need to move focus into the component manually. Once\nthe focus is placed inside the component it is fully keyboard accessible.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const MenuList = React.forwardRef(function MenuList(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 329,
+          "path": "packages/mui-material/src/MenuList/MenuList.js",
+          "start_line": 79
+        },
+        "status": "partial"
+      },
+      "id": "ds.menu-list",
+      "package": "@mui/material",
+      "symbol": "MenuList"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const MobileStepper = React.forwardRef(function MobileStepper(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 244,
+          "path": "packages/mui-material/src/MobileStepper/MobileStepper.js",
+          "start_line": 134
+        },
+        "status": "partial"
+      },
+      "id": "ds.mobile-stepper",
+      "package": "@mui/material",
+      "symbol": "MobileStepper"
+    },
+    {
+      "details": {
+        "documentation": "Modal is a lower-level construct that is leveraged by the following components:\n- [Dialog](/material-ui/api/dialog/)\n- [Drawer](/material-ui/api/drawer/)\n- [Menu](/material-ui/api/menu/)\n- [Popover](/material-ui/api/popover/)\nIf you are creating a modal dialog, you probably want to use the [Dialog](/material-ui/api/dialog/) component\nrather than directly using Modal.\nThis component shares many concepts with [react-overlays](https://react-bootstrap.github.io/react-overlays/#modals).",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Modal = React.forwardRef(function Modal(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 205,
+          "path": "packages/mui-material/src/Modal/Modal.js",
+          "start_line": 76
+        },
+        "status": "partial"
+      },
+      "id": "ds.modal",
+      "package": "@mui/material",
+      "symbol": "Modal"
+    },
+    {
+      "details": {
+        "documentation": "An alternative to `<Select native />` with a much smaller bundle size footprint.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const NativeSelect = React.forwardRef(function NativeSelect(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 73,
+          "path": "packages/mui-material/src/NativeSelect/NativeSelect.js",
+          "start_line": 29
+        },
+        "status": "partial"
+      },
+      "id": "ds.native-select",
+      "package": "@mui/material",
+      "symbol": "NativeSelect"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature",
+            "reason": "the React pack did not extract the component from this public re-export"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 235,
+          "path": "packages/mui-material/src/index.js",
+          "start_line": 235
+        },
+        "status": "partial"
+      },
+      "id": "ds.no-ssr",
+      "package": "@mui/material",
+      "symbol": "NoSsr"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const OutlinedInput = React.forwardRef(function OutlinedInput(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 277,
+          "path": "packages/mui-material/src/OutlinedInput/OutlinedInput.js",
+          "start_line": 190
+        },
+        "status": "partial"
+      },
+      "id": "ds.outlined-input",
+      "package": "@mui/material",
+      "symbol": "OutlinedInput"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Pagination = React.forwardRef(function Pagination(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 181,
+          "path": "packages/mui-material/src/Pagination/Pagination.js",
+          "start_line": 57
+        },
+        "status": "partial"
+      },
+      "id": "ds.pagination",
+      "package": "@mui/material",
+      "symbol": "Pagination"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const PaginationItem = React.forwardRef(function PaginationItem(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 412,
+          "path": "packages/mui-material/src/PaginationItem/PaginationItem.js",
+          "start_line": 304
+        },
+        "status": "partial"
+      },
+      "id": "ds.pagination-item",
+      "package": "@mui/material",
+      "symbol": "PaginationItem"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Paper = React.forwardRef(function Paper(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 136,
+          "path": "packages/mui-material/src/Paper/Paper.js",
+          "start_line": 77
+        },
+        "status": "partial"
+      },
+      "id": "ds.paper",
+      "package": "@mui/material",
+      "symbol": "Paper"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Popover = React.forwardRef(function Popover(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 448,
+          "path": "packages/mui-material/src/Popover/Popover.js",
+          "start_line": 95
+        },
+        "status": "partial"
+      },
+      "id": "ds.popover",
+      "package": "@mui/material",
+      "symbol": "Popover"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature",
+            "reason": "the React pack did not extract the component from this public re-export"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 253,
+          "path": "packages/mui-material/src/index.js",
+          "start_line": 253
+        },
+        "status": "partial"
+      },
+      "id": "ds.popper",
+      "package": "@mui/material",
+      "symbol": "Popper"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature",
+            "reason": "the React pack did not extract the component from this public re-export"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 256,
+          "path": "packages/mui-material/src/index.js",
+          "start_line": 256
+        },
+        "status": "partial"
+      },
+      "id": "ds.portal",
+      "package": "@mui/material",
+      "symbol": "Portal"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Radio = React.forwardRef(function Radio(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 220,
+          "path": "packages/mui-material/src/Radio/Radio.js",
+          "start_line": 122
+        },
+        "status": "partial"
+      },
+      "id": "ds.radio",
+      "package": "@mui/material",
+      "symbol": "Radio"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const RadioGroup = React.forwardRef(function RadioGroup(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 97,
+          "path": "packages/mui-material/src/RadioGroup/RadioGroup.js",
+          "start_line": 24
+        },
+        "status": "partial"
+      },
+      "id": "ds.radio-group",
+      "package": "@mui/material",
+      "symbol": "RadioGroup"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Rating = React.forwardRef(function Rating(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 695,
+          "path": "packages/mui-material/src/Rating/Rating.js",
+          "start_line": 362
+        },
+        "status": "partial"
+      },
+      "id": "ds.rating",
+      "package": "@mui/material",
+      "symbol": "Rating"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const ScopedCssBaseline = React.forwardRef(function ScopedCssBaseline(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 81,
+          "path": "packages/mui-material/src/ScopedCssBaseline/ScopedCssBaseline.js",
+          "start_line": 61
+        },
+        "status": "partial"
+      },
+      "id": "ds.scoped-css-baseline",
+      "package": "@mui/material",
+      "symbol": "ScopedCssBaseline"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Select = React.forwardRef(function Select(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 139,
+          "path": "packages/mui-material/src/Select/Select.js",
+          "start_line": 45
+        },
+        "status": "partial"
+      },
+      "id": "ds.select",
+      "package": "@mui/material",
+      "symbol": "Select"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Skeleton = React.forwardRef(function Skeleton(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 273,
+          "path": "packages/mui-material/src/Skeleton/Skeleton.js",
+          "start_line": 236
+        },
+        "status": "partial"
+      },
+      "id": "ds.skeleton",
+      "package": "@mui/material",
+      "symbol": "Skeleton"
+    },
+    {
+      "details": {
+        "documentation": "The Slide transition is used by the [Drawer](/material-ui/react-drawer/) component.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Slide = React.forwardRef(function Slide(props, ref)"
+        },
+        "source_evidence": {
+          "end_line": 309,
+          "path": "packages/mui-material/src/Slide/Slide.js",
+          "start_line": 113
+        },
+        "status": "partial"
+      },
+      "id": "ds.slide",
+      "package": "@mui/material",
+      "symbol": "Slide"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Slider = React.forwardRef(function Slider(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 825,
+          "path": "packages/mui-material/src/Slider/Slider.js",
+          "start_line": 562
+        },
+        "status": "partial"
+      },
+      "id": "ds.slider",
+      "package": "@mui/material",
+      "symbol": "Slider"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Snackbar = React.forwardRef(function Snackbar(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 223,
+          "path": "packages/mui-material/src/Snackbar/Snackbar.js",
+          "start_line": 96
+        },
+        "status": "partial"
+      },
+      "id": "ds.snackbar",
+      "package": "@mui/material",
+      "symbol": "Snackbar"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const SnackbarContent = React.forwardRef(function SnackbarContent(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 99,
+          "path": "packages/mui-material/src/SnackbarContent/SnackbarContent.js",
+          "start_line": 74
+        },
+        "status": "partial"
+      },
+      "id": "ds.snackbar-content",
+      "package": "@mui/material",
+      "symbol": "SnackbarContent"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const SpeedDial = React.forwardRef(function SpeedDial(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 479,
+          "path": "packages/mui-material/src/SpeedDial/SpeedDial.js",
+          "start_line": 151
+        },
+        "status": "partial"
+      },
+      "id": "ds.speed-dial",
+      "package": "@mui/material",
+      "symbol": "SpeedDial"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const SpeedDialAction = React.forwardRef(function SpeedDialAction(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 321,
+          "path": "packages/mui-material/src/SpeedDialAction/SpeedDialAction.js",
+          "start_line": 190
+        },
+        "status": "partial"
+      },
+      "id": "ds.speed-dial-action",
+      "package": "@mui/material",
+      "symbol": "SpeedDialAction"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const SpeedDialIcon = React.forwardRef(function SpeedDialIcon(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 112,
+          "path": "packages/mui-material/src/SpeedDialIcon/SpeedDialIcon.js",
+          "start_line": 86
+        },
+        "status": "partial"
+      },
+      "id": "ds.speed-dial-icon",
+      "package": "@mui/material",
+      "symbol": "SpeedDialIcon"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature",
+            "reason": "the React pack did not extract the component from this public re-export"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 298,
+          "path": "packages/mui-material/src/index.js",
+          "start_line": 298
+        },
+        "status": "partial"
+      },
+      "id": "ds.stack",
+      "package": "@mui/material",
+      "symbol": "Stack"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Step = React.forwardRef(function Step(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 145,
+          "path": "packages/mui-material/src/Step/Step.js",
+          "start_line": 77
+        },
+        "status": "partial"
+      },
+      "id": "ds.step",
+      "package": "@mui/material",
+      "symbol": "Step"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const StepButton = React.forwardRef(function StepButton(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 139,
+          "path": "packages/mui-material/src/StepButton/StepButton.js",
+          "start_line": 89
+        },
+        "status": "partial"
+      },
+      "id": "ds.step-button",
+      "package": "@mui/material",
+      "symbol": "StepButton"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const StepConnector = React.forwardRef(function StepConnector(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 123,
+          "path": "packages/mui-material/src/StepConnector/StepConnector.js",
+          "start_line": 103
+        },
+        "status": "partial"
+      },
+      "id": "ds.step-connector",
+      "package": "@mui/material",
+      "symbol": "StepConnector"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const StepContent = React.forwardRef(function StepContent(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 134,
+          "path": "packages/mui-material/src/StepContent/StepContent.js",
+          "start_line": 78
+        },
+        "status": "partial"
+      },
+      "id": "ds.step-content",
+      "package": "@mui/material",
+      "symbol": "StepContent"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const StepIcon = React.forwardRef(function StepIcon(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 115,
+          "path": "packages/mui-material/src/StepIcon/StepIcon.js",
+          "start_line": 56
+        },
+        "status": "partial"
+      },
+      "id": "ds.step-icon",
+      "package": "@mui/material",
+      "symbol": "StepIcon"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const StepLabel = React.forwardRef(function StepLabel(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 243,
+          "path": "packages/mui-material/src/StepLabel/StepLabel.js",
+          "start_line": 163
+        },
+        "status": "partial"
+      },
+      "id": "ds.step-label",
+      "package": "@mui/material",
+      "symbol": "StepLabel"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Stepper = React.forwardRef(function Stepper(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 209,
+          "path": "packages/mui-material/src/Stepper/Stepper.js",
+          "start_line": 111
+        },
+        "status": "partial"
+      },
+      "id": "ds.stepper",
+      "package": "@mui/material",
+      "symbol": "Stepper"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const SvgIcon = React.forwardRef(function SvgIcon(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 151,
+          "path": "packages/mui-material/src/SvgIcon/SvgIcon.js",
+          "start_line": 97
+        },
+        "status": "partial"
+      },
+      "id": "ds.svg-icon",
+      "package": "@mui/material",
+      "symbol": "SvgIcon"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const SwipeableDrawer = React.forwardRef(function SwipeableDrawer(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 659,
+          "path": "packages/mui-material/src/SwipeableDrawer/SwipeableDrawer.js",
+          "start_line": 145
+        },
+        "status": "partial"
+      },
+      "id": "ds.swipeable-drawer",
+      "package": "@mui/material",
+      "symbol": "SwipeableDrawer"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Switch = React.forwardRef(function Switch(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 385,
+          "path": "packages/mui-material/src/Switch/Switch.js",
+          "start_line": 294
+        },
+        "status": "partial"
+      },
+      "id": "ds.switch",
+      "package": "@mui/material",
+      "symbol": "Switch"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Tab = React.forwardRef(function Tab(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 311,
+          "path": "packages/mui-material/src/Tab/Tab.js",
+          "start_line": 201
+        },
+        "status": "partial"
+      },
+      "id": "ds.tab",
+      "package": "@mui/material",
+      "symbol": "Tab"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const TabScrollButton = React.forwardRef(function TabScrollButton(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 120,
+          "path": "packages/mui-material/src/TabScrollButton/TabScrollButton.js",
+          "start_line": 57
+        },
+        "status": "partial"
+      },
+      "id": "ds.tab-scroll-button",
+      "package": "@mui/material",
+      "symbol": "TabScrollButton"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Table = React.forwardRef(function Table(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 94,
+          "path": "packages/mui-material/src/Table/Table.js",
+          "start_line": 56
+        },
+        "status": "partial"
+      },
+      "id": "ds.table",
+      "package": "@mui/material",
+      "symbol": "Table"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const TableBody = React.forwardRef(function TableBody(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 57,
+          "path": "packages/mui-material/src/TableBody/TableBody.js",
+          "start_line": 34
+        },
+        "status": "partial"
+      },
+      "id": "ds.table-body",
+      "package": "@mui/material",
+      "symbol": "TableBody"
+    },
+    {
+      "details": {
+        "documentation": "The component renders a `<th>` element when the parent context is a header\nor otherwise a `<td>` element.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const TableCell = React.forwardRef(function TableCell(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 240,
+          "path": "packages/mui-material/src/TableCell/TableCell.js",
+          "start_line": 174
+        },
+        "status": "partial"
+      },
+      "id": "ds.table-cell",
+      "package": "@mui/material",
+      "symbol": "TableCell"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const TableContainer = React.forwardRef(function TableContainer(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 48,
+          "path": "packages/mui-material/src/TableContainer/TableContainer.js",
+          "start_line": 28
+        },
+        "status": "partial"
+      },
+      "id": "ds.table-container",
+      "package": "@mui/material",
+      "symbol": "TableContainer"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const TableFooter = React.forwardRef(function TableFooter(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 57,
+          "path": "packages/mui-material/src/TableFooter/TableFooter.js",
+          "start_line": 34
+        },
+        "status": "partial"
+      },
+      "id": "ds.table-footer",
+      "package": "@mui/material",
+      "symbol": "TableFooter"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const TableHead = React.forwardRef(function TableHead(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 57,
+          "path": "packages/mui-material/src/TableHead/TableHead.js",
+          "start_line": 34
+        },
+        "status": "partial"
+      },
+      "id": "ds.table-head",
+      "package": "@mui/material",
+      "symbol": "TableHead"
+    },
+    {
+      "details": {
+        "documentation": "A `TableCell` based component for placing inside `TableFooter` for pagination.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const TablePagination = React.forwardRef(function TablePagination(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 345,
+          "path": "packages/mui-material/src/TablePagination/TablePagination.js",
+          "start_line": 169
+        },
+        "status": "partial"
+      },
+      "id": "ds.table-pagination",
+      "package": "@mui/material",
+      "symbol": "TablePagination"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const TablePaginationActions = React.forwardRef(function TablePaginationActions(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 241,
+          "path": "packages/mui-material/src/TablePaginationActions/TablePaginationActions.js",
+          "start_line": 59
+        },
+        "status": "partial"
+      },
+      "id": "ds.table-pagination-actions",
+      "package": "@mui/material",
+      "symbol": "TablePaginationActions"
+    },
+    {
+      "details": {
+        "documentation": "Will automatically set dynamic row height\nbased on the material table element parent (head, body, etc).",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const TableRow = React.forwardRef(function TableRow(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 92,
+          "path": "packages/mui-material/src/TableRow/TableRow.js",
+          "start_line": 60
+        },
+        "status": "partial"
+      },
+      "id": "ds.table-row",
+      "package": "@mui/material",
+      "symbol": "TableRow"
+    },
+    {
+      "details": {
+        "documentation": "A button based label for placing inside `TableCell` for column sorting.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const TableSortLabel = React.forwardRef(function TableSortLabel(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 151,
+          "path": "packages/mui-material/src/TableSortLabel/TableSortLabel.js",
+          "start_line": 98
+        },
+        "status": "partial"
+      },
+      "id": "ds.table-sort-label",
+      "package": "@mui/material",
+      "symbol": "TableSortLabel"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Tabs = React.forwardRef(function Tabs(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 929,
+          "path": "packages/mui-material/src/Tabs/Tabs.js",
+          "start_line": 257
+        },
+        "status": "partial"
+      },
+      "id": "ds.tabs",
+      "package": "@mui/material",
+      "symbol": "Tabs"
+    },
+    {
+      "details": {
+        "documentation": "The `TextField` is a convenience wrapper for the most common cases (80%).\nIt cannot be all things to all people, otherwise the API would grow out of control.\n## Advanced Configuration\nIt's important to understand that the text field is a simple abstraction\non top of the following components:\n- [FormControl](/material-ui/api/form-control/)\n- [InputLabel](/material-ui/api/input-label/)\n- [FilledInput](/material-ui/api/filled-input/)\n- [OutlinedInput](/material-ui/api/outlined-input/)\n- [Input](/material-ui/api/input/)\n- [FormHelperText](/material-ui/api/form-helper-text/)\nIf you wish to alter the props applied to the `input` element, you can do so as follows:\n```jsx\nconst slotProps = {\nhtmlInput: {\nstep: 300\n}\n};\nreturn <TextField id=\"time\" type=\"time\" slotProps={slotProps} />;\n```\nFor advanced cases, please look at the source of TextField by clicking on the\n\"Edit this page\" button above. Consider either:\n- using the `slotProps` prop for passing values directly to the components\n- using the underlying components directly as shown in the demos",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const TextField = React.forwardRef(function TextField(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 275,
+          "path": "packages/mui-material/src/TextField/TextField.js",
+          "start_line": 75
+        },
+        "status": "partial"
+      },
+      "id": "ds.text-field",
+      "package": "@mui/material",
+      "symbol": "TextField"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature",
+            "reason": "the React pack did not extract the component from this public re-export"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 373,
+          "path": "packages/mui-material/src/index.js",
+          "start_line": 373
+        },
+        "status": "partial"
+      },
+      "id": "ds.textarea-autosize",
+      "package": "@mui/material",
+      "symbol": "TextareaAutosize"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "props type `ThemeProviderProps` inherits fields that require type resolution"
+          }
+        ],
+        "signature": {
+          "parameters": [
+            {
+              "name": "children",
+              "required": false,
+              "type_text": "React.ReactNode"
+            },
+            {
+              "name": "theme",
+              "required": true,
+              "type_text": "Partial<Theme> | ((outerTheme: Theme) => Theme)"
+            },
+            {
+              "description": "The document used to perform `disableTransitionOnChange` feature",
+              "name": "documentNode",
+              "required": false,
+              "type_text": "Document | null | undefined"
+            },
+            {
+              "description": "The default mode when the local storage has no mode yet,\nrequires the theme to have `colorSchemes` with light and dark.",
+              "name": "defaultMode",
+              "required": false,
+              "type_text": "'light' | 'dark' | 'system' | undefined"
+            },
+            {
+              "description": "The window that attaches the 'storage' event listener",
+              "name": "storageWindow",
+              "required": false,
+              "type_text": "Window | null | undefined"
+            },
+            {
+              "description": "The storage manager to be used for storing the mode and color scheme",
+              "name": "storageManager",
+              "required": false,
+              "type_text": "StorageManager | null | undefined"
+            },
+            {
+              "description": "localStorage key used to store application `mode`",
+              "name": "modeStorageKey",
+              "required": false,
+              "type_text": "string | undefined"
+            },
+            {
+              "description": "localStorage key used to store `colorScheme`",
+              "name": "colorSchemeStorageKey",
+              "required": false,
+              "type_text": "string | undefined"
+            },
+            {
+              "name": "noSsr",
+              "required": false,
+              "type_text": "boolean | undefined"
+            },
+            {
+              "description": "Disable CSS transitions when switching between modes or color schemes",
+              "name": "disableTransitionOnChange",
+              "required": false,
+              "type_text": "boolean | undefined"
+            }
+          ],
+          "type_text": "export default function ThemeProvider<Theme = DefaultTheme>({\n  theme,\n  ...props\n}: ThemeProviderProps<Theme>)"
+        },
+        "source_evidence": {
+          "end_line": 109,
+          "path": "packages/mui-material/src/styles/ThemeProvider.tsx",
+          "start_line": 85
+        },
+        "status": "partial"
+      },
+      "id": "ds.theme-provider",
+      "package": "@mui/material",
+      "symbol": "ThemeProvider"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const ToggleButton = React.forwardRef(function ToggleButton(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 226,
+          "path": "packages/mui-material/src/ToggleButton/ToggleButton.js",
+          "start_line": 144
+        },
+        "status": "partial"
+      },
+      "id": "ds.toggle-button",
+      "package": "@mui/material",
+      "symbol": "ToggleButton"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const ToggleButtonGroup = React.forwardRef(function ToggleButtonGroup(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 276,
+          "path": "packages/mui-material/src/ToggleButtonGroup/ToggleButtonGroup.js",
+          "start_line": 136
+        },
+        "status": "partial"
+      },
+      "id": "ds.toggle-button-group",
+      "package": "@mui/material",
+      "symbol": "ToggleButtonGroup"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Toolbar = React.forwardRef(function Toolbar(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 92,
+          "path": "packages/mui-material/src/Toolbar/Toolbar.js",
+          "start_line": 64
+        },
+        "status": "partial"
+      },
+      "id": "ds.toolbar",
+      "package": "@mui/material",
+      "symbol": "Toolbar"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Tooltip = React.forwardRef(function Tooltip(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 708,
+          "path": "packages/mui-material/src/Tooltip/Tooltip.js",
+          "start_line": 222
+        },
+        "status": "partial"
+      },
+      "id": "ds.tooltip",
+      "package": "@mui/material",
+      "symbol": "Tooltip"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Typography = React.forwardRef(function Typography(inProps, ref)"
+        },
+        "source_evidence": {
+          "end_line": 163,
+          "path": "packages/mui-material/src/Typography/Typography.js",
+          "start_line": 118
+        },
+        "status": "partial"
+      },
+      "id": "ds.typography",
+      "package": "@mui/material",
+      "symbol": "Typography"
+    },
+    {
+      "details": {
+        "signature": {
+          "parameters": [
+            {
+              "name": "props",
+              "required": true,
+              "type_text": "FocusTrapProps"
+            }
+          ],
+          "type_text": "function FocusTrap(props: FocusTrapProps): React.JSX.Element"
+        },
+        "source_evidence": {
+          "end_line": 433,
+          "path": "packages/mui-material/src/Unstable_TrapFocus/FocusTrap.tsx",
+          "start_line": 129
+        },
+        "status": "complete"
+      },
+      "id": "ds.unstable-trap-focus",
+      "package": "@mui/material",
+      "symbol": "Unstable_TrapFocus"
+    },
+    {
+      "details": {
+        "documentation": "The Zoom transition can be used for the floating variant of the\n[Button](/material-ui/react-floating-action-button/#animation) component.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "the exported component has no direct props type annotation"
+          }
+        ],
+        "signature": {
+          "type_text": "const Zoom = React.forwardRef(function Zoom(props, ref)"
+        },
+        "source_evidence": {
+          "end_line": 165,
+          "path": "packages/mui-material/src/Zoom/Zoom.js",
+          "start_line": 30
+        },
+        "status": "partial"
+      },
+      "id": "ds.zoom",
+      "package": "@mui/material",
+      "symbol": "Zoom"
+    }
+  ],
+  "schema_version": 1,
+  "tokens": [
+    {
+      "category": "color",
+      "details": {
+        "discovered_literal_value": "#000",
+        "source_evidence": {
+          "end_line": 8,
+          "path": "packages/mui-material/src/colors/common.ts",
+          "start_line": 8
+        },
+        "status": "complete"
+      },
+      "id": "token:@mui/material#colors.common.black",
+      "key": "colors.common.black",
+      "package": "@mui/material",
+      "value": "#000"
+    },
+    {
+      "category": "color",
+      "details": {
+        "discovered_literal_value": "#fff",
+        "source_evidence": {
+          "end_line": 12,
+          "path": "packages/mui-material/src/colors/common.ts",
+          "start_line": 12
+        },
+        "status": "complete"
+      },
+      "id": "token:@mui/material#colors.common.white",
+      "key": "colors.common.white",
+      "package": "@mui/material",
+      "value": "#fff"
+    }
+  ]
+}

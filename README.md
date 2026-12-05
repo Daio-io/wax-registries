@@ -4,6 +4,27 @@ This catalogue stores generated registry JSON for Wax scans. Each published
 registry is pinned to an upstream release tag and commit. Find its paths,
 hashes and provenance in the [catalogue index](catalog/index.json).
 
+## Material UI
+
+The [React registry](systems/mui/releases/9.6.0/.wax/registries/react.json)
+covers 132 components and the two `colors.common` tokens from
+[`@mui/material@9.6.0`](https://github.com/mui/material-ui/releases/tag/v9.6.0).
+It matches named imports such as `import { Button } from '@mui/material'` and
+`import { ThemeProvider } from '@mui/material/styles'`. The React pack leaves
+default subpath imports such as `import Button from '@mui/material/Button'`
+unresolved.
+
+```sh
+wax scan --language react --root src \
+  --design-system https://raw.githubusercontent.com/Daio-io/wax-registries/main/systems/mui/releases/9.6.0/.wax/registries/react.json
+```
+
+To regenerate, use the pinned checkout and discovery command in
+[provenance.json](systems/mui/releases/9.6.0/provenance.json). Add the listed
+public re-exports with package `@mui/material` and source evidence from
+`packages/mui-material/src/index.js`. Keep signature details partial until
+the React pack can extract them.
+
 ## shadcn/ui
 
 The [React registry](systems/shadcn/releases/4.23.0/.wax/registries/react.json)
