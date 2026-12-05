@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "upstream": {
+    "repository": "https://android.googlesource.com/platform/frameworks/support",
+    "package": "androidx.compose.material3:material3",
+    "version": "1.5.0",
+    "commit": "919e948eaa351c590e7e6fc89d4014fad7a6e78c",
+    "source_root": "compose/material3/material3",
+    "api_signature_path": "compose/material3/material3/api/current.txt",
+    "published_android_sources": {
+      "url": "https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3-android/1.5.0/material3-android-1.5.0-sources.jar",
+      "sha256": "0766621e44a17f544d438458d8af5078cfa1b216492891da887ee3e6397c9e6d"
+    },
+    "license": "Apache-2.0"
+  },
+  "generation": {
+    "command": "python3 scripts/generate-compose-material3.py \"$upstream\" \"$upstream/discovered.json\" > compose.json",
+    "selection": "Use the AndroidX public API signature file to select public Kotlin-callable composables and MaterialTheme roles. Retain Wax-discovered signatures when available and record source evidence for every entry.",
+    "verified_wax_version": "0.12.0-alpha1",
+    "verified_compose_pack_version": "0.12.0-alpha1",
+    "discovery_command": "wax registry discover --repo-root \"$upstream\" --design-system compose-material3 --name \"Jetpack Compose Material 3\" --language compose --root src/commonMain/kotlin/androidx/compose/material3 --root src/androidMain/kotlin/androidx/compose/material3 --root src/jvmAndAndroidMain/kotlin/androidx/compose/material3 --dry-run"
+  },
+  "component_count": 154,
+  "token_count": 86
+}

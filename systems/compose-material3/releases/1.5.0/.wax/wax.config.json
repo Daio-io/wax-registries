@@ -1,0 +1,14 @@
+{
+  "schema_version": 2,
+  "languages": {},
+  "design_systems": {
+    "compose-material3": {
+      "name": "Jetpack Compose Material 3",
+      "registries": {
+        "compose": {
+          "source": ".wax/registries/compose.json"
+        }
+      }
+    }
+  }
+}
