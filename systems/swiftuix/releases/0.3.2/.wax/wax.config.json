@@ -1,0 +1,13 @@
+{
+  "design_systems": {
+    "swiftuix": {
+      "name": "SwiftUIX",
+      "registries": {
+        "swift": {
+          "source": ".wax/registries/swift.json"
+        }
+      }
+    }
+  },
+  "schema_version": 2
+}

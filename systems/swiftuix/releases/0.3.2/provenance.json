@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "upstream": {
+    "repository": "https://github.com/SwiftUIX/SwiftUIX",
+    "tag": "0.3.2",
+    "commit": "3a99044b7045fb5907a7df18c7fe323e5656c6ab",
+    "source_root": "Sources/SwiftUIX"
+  },
+  "generation": {
+    "command": "wax registry discover --design-system swiftuix --name SwiftUIX --language swift --root Sources/SwiftUIX --dry-run",
+    "wax_version": "0.12.0-alpha1",
+    "swift_pack_version": "0.12.0-alpha1",
+    "import_pattern": "import SwiftUIX",
+    "discovered_component_count": 53,
+    "source_reviewed_components": [
+      "ActivityIndicator",
+      "AppActivityView",
+      "AttributedText",
+      "CocoaScrollView",
+      "DocumentPicker",
+      "ImagePicker",
+      "MailComposer",
+      "QuickLookPreview",
+      "SearchBar",
+      "VisualEffectBlurView",
+      "VisualEffectView"
+    ]
+  },
+  "component_count": 64
+}

@@ -1,0 +1,1674 @@
+{
+  "components": [
+    {
+      "details": {
+        "documentation": "Displays an activity spinner.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "initializer signatures are outside the source review for this entry"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 10,
+          "path": "Sources/SwiftUIX/Intramodular/Activity Indicator/ActivityIndicator.swift",
+          "start_line": 10
+        },
+        "status": "partial"
+      },
+      "id": "ds.activity-indicator",
+      "package": "SwiftUIX",
+      "symbol": "ActivityIndicator"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "no direct initializer was observed; synthesized or inherited initializer facts require compiler resolution"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 65,
+          "path": "Sources/SwiftUIX/Intramodular/Presentation/AlertPresentationLink.swift",
+          "start_line": 7
+        },
+        "status": "partial"
+      },
+      "id": "ds.alert-presentation-link",
+      "package": "SwiftUIX",
+      "symbol": "AlertPresentationLink"
+    },
+    {
+      "details": {
+        "signature": {
+          "parameters": [
+            {
+              "name": "view",
+              "required": true,
+              "type_kind": "object",
+              "type_text": "V"
+            }
+          ],
+          "type_text": "public init<V: View>(_ view: V)"
+        },
+        "source_evidence": {
+          "end_line": 81,
+          "path": "Sources/SwiftUIX/Intramodular/Presentation/AnyPresentationView.swift",
+          "start_line": 9
+        },
+        "status": "complete"
+      },
+      "id": "ds.any-presentation-view",
+      "package": "SwiftUIX",
+      "symbol": "AnyPresentationView"
+    },
+    {
+      "details": {
+        "documentation": "Presents the iOS activity sheet for sharing items.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "initializer signatures are outside the source review for this entry"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 11,
+          "path": "Sources/SwiftUIX/Intramodular/App Activities/AppActivityView.swift",
+          "start_line": 11
+        },
+        "status": "partial"
+      },
+      "id": "ds.app-activity-view",
+      "package": "SwiftUIX",
+      "symbol": "AppActivityView"
+    },
+    {
+      "details": {
+        "documentation": "Displays an attributed string.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "initializer signatures are outside the source review for this entry"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 12,
+          "path": "Sources/SwiftUIX/Intramodular/Text/AttributedText.swift",
+          "start_line": 12
+        },
+        "status": "partial"
+      },
+      "id": "ds.attributed-text",
+      "package": "SwiftUIX",
+      "symbol": "AttributedText"
+    },
+    {
+      "details": {
+        "documentation": "A view that arranges its children in a vertical/horizontal line.\nThe axis is determined in accordance to the size proposed by the parent container.",
+        "signature": {
+          "parameters": [
+            {
+              "name": "preferredAxis",
+              "required": true,
+              "type_kind": "object",
+              "type_text": "Axis"
+            },
+            {
+              "default": ".center",
+              "name": "alignment",
+              "required": false,
+              "type_kind": "object",
+              "type_text": "Alignment"
+            },
+            {
+              "default": "nil,\n        @ViewBuilder",
+              "name": "spacing",
+              "required": false,
+              "type_kind": "object",
+              "type_text": "CGFloat?"
+            },
+            {
+              "name": "content",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "() -> Content"
+            }
+          ],
+          "type_text": "public init(\n        preferredAxis: Axis,\n        alignment: Alignment = .center,\n        spacing: CGFloat? = nil,\n        @ViewBuilder content: () -> Content\n    )"
+        },
+        "source_evidence": {
+          "end_line": 79,
+          "path": "Sources/SwiftUIX/Intramodular/Layout/AutomaticAxisStack.swift",
+          "start_line": 11
+        },
+        "status": "complete"
+      },
+      "id": "ds.automatic-axis-stack",
+      "package": "SwiftUIX",
+      "symbol": "AutomaticAxisStack"
+    },
+    {
+      "details": {
+        "documentation": "A view that arranges its children in a vertical/horizontal line.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "no direct initializer was observed; synthesized or inherited initializer facts require compiler resolution"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 43,
+          "path": "Sources/SwiftUIX/Intramodular/Layout/AxisStack.swift",
+          "start_line": 15
+        },
+        "status": "partial"
+      },
+      "id": "ds.axis-stack",
+      "package": "SwiftUIX",
+      "symbol": "AxisStack"
+    },
+    {
+      "details": {
+        "signature": {
+          "parameters": [
+            {
+              "name": "style",
+              "required": true,
+              "type_text": "UIBlurEffect.Style"
+            },
+            {
+              "name": "content",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "() -> Content"
+            }
+          ],
+          "type_text": "public init(style: UIBlurEffect.Style, @ViewBuilder content: () -> Content)"
+        },
+        "source_evidence": {
+          "end_line": 27,
+          "path": "Sources/SwiftUIX/Intramodular/Drawing & Graphics/Visual Effects/BlurEffectView.swift",
+          "start_line": 11
+        },
+        "status": "complete"
+      },
+      "id": "ds.blur-effect-view",
+      "package": "SwiftUIX",
+      "symbol": "BlurEffectView"
+    },
+    {
+      "details": {
+        "signature": {
+          "parameters": [
+            {
+              "name": "content",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "@escaping (CellProxy) -> Content"
+            }
+          ],
+          "type_text": "public init(\n        @ViewBuilder content: @escaping (CellProxy) -> Content\n    )"
+        },
+        "source_evidence": {
+          "end_line": 76,
+          "path": "Sources/SwiftUIX/Intramodular/List/ListRowManager.swift",
+          "start_line": 61
+        },
+        "status": "complete"
+      },
+      "id": "ds.cell-reader",
+      "package": "SwiftUIX",
+      "symbol": "CellReader"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "no direct initializer was observed; synthesized or inherited initializer facts require compiler resolution"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 41,
+          "path": "Sources/SwiftUIX/Intramodular/Bridging/CocoaHostingController+Utilities.swift",
+          "start_line": 9
+        },
+        "status": "partial"
+      },
+      "id": "ds.cocoa-hosting-controller-content",
+      "package": "SwiftUIX",
+      "symbol": "CocoaHostingControllerContent"
+    },
+    {
+      "details": {
+        "documentation": "`CocoaList` is a port of `NSTableView` for SwiftUI.\nUse it with the `View.cocoaListItem(id:)` modifier to build a high-performance plain list in SwiftUI.\nUsage:\n```swift\nstruct ContentView: View {\nvar body: some View {\nCocoaList {\nForEach(0..<100, id: \\.self) { index in\nText(verbatim: \"Item \\(index)\")\n.cocoaListItem(id: index)\n}\n}\n}\n}\n```",
+        "signature": {
+          "parameters": [
+            {
+              "name": "_content",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "@escaping (Self) -> V"
+            }
+          ],
+          "type_text": "public init<V: View>(_content: @escaping (Self) -> V)"
+        },
+        "source_evidence": {
+          "end_line": 66,
+          "path": "Sources/SwiftUIX/Intramodular/List/CocoaList.swift",
+          "start_line": 29
+        },
+        "status": "complete"
+      },
+      "id": "ds.cocoa-list",
+      "package": "SwiftUIX",
+      "symbol": "CocoaList"
+    },
+    {
+      "details": {
+        "signature": {
+          "parameters": [
+            {
+              "name": "content",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "() -> Content"
+            }
+          ],
+          "type_text": "public init(@ViewBuilder content: () -> Content)"
+        },
+        "source_evidence": {
+          "end_line": 33,
+          "path": "Sources/SwiftUIX/Intramodular/Navigation/CocoaNavigationView.swift",
+          "start_line": 10
+        },
+        "status": "complete"
+      },
+      "id": "ds.cocoa-navigation-view",
+      "package": "SwiftUIX",
+      "symbol": "CocoaNavigationView"
+    },
+    {
+      "details": {
+        "documentation": "Wraps UIScrollView for use in SwiftUI.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "initializer signatures are outside the source review for this entry"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 12,
+          "path": "Sources/SwiftUIX/Intramodular/Scroll View/CocoaScrollView.swift",
+          "start_line": 12
+        },
+        "status": "partial"
+      },
+      "id": "ds.cocoa-scroll-view",
+      "package": "SwiftUIX",
+      "symbol": "CocoaScrollView"
+    },
+    {
+      "details": {
+        "documentation": "A view whose child is defined as a function of a `ScrollViewProxy` targeting the collection views within the child.",
+        "signature": {
+          "parameters": [
+            {
+              "name": "content",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "@escaping (CocoaScrollViewProxy) -> Content"
+            }
+          ],
+          "type_text": "public init(\n        @ViewBuilder content: @escaping (CocoaScrollViewProxy) -> Content\n    )"
+        },
+        "source_evidence": {
+          "end_line": 57,
+          "path": "Sources/SwiftUIX/Intramodular/Scroll View/CocoaScrollViewReader.swift",
+          "start_line": 37
+        },
+        "status": "complete"
+      },
+      "id": "ds.cocoa-scroll-view-reader",
+      "package": "SwiftUIX",
+      "symbol": "CocoaScrollViewReader"
+    },
+    {
+      "details": {
+        "documentation": "A control that displays an editable text interface.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "no direct initializer was observed; synthesized or inherited initializer facts require compiler resolution"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 96,
+          "path": "Sources/SwiftUIX/Intramodular/Text/CocoaTextField.swift",
+          "start_line": 11
+        },
+        "status": "partial"
+      },
+      "id": "ds.cocoa-text-field",
+      "package": "SwiftUIX",
+      "symbol": "CocoaTextField"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "no direct initializer was observed; synthesized or inherited initializer facts require compiler resolution"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 35,
+          "path": "Sources/SwiftUIX/Intramodular/Collection View/CollectionView.swift",
+          "start_line": 11
+        },
+        "status": "partial"
+      },
+      "id": "ds.collection-view",
+      "package": "SwiftUIX",
+      "symbol": "CollectionView"
+    },
+    {
+      "details": {
+        "documentation": "A view whose child is defined as a function of a `CollectionViewProxy` targeting the collection views within the child.",
+        "signature": {
+          "parameters": [
+            {
+              "name": "content",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "@escaping (CollectionViewProxy) -> Content"
+            }
+          ],
+          "type_text": "public init(\n        @ViewBuilder content: @escaping (CollectionViewProxy) -> Content\n    )"
+        },
+        "source_evidence": {
+          "end_line": 148,
+          "path": "Sources/SwiftUIX/Intramodular/Collection View/CollectionViewReader.swift",
+          "start_line": 130
+        },
+        "status": "complete"
+      },
+      "id": "ds.collection-view-reader",
+      "package": "SwiftUIX",
+      "symbol": "CollectionViewReader"
+    },
+    {
+      "details": {
+        "signature": {
+          "parameters": [
+            {
+              "name": "content",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "() -> Content"
+            }
+          ],
+          "type_text": "public init(@ViewBuilder content: () -> Content)"
+        },
+        "source_evidence": {
+          "end_line": 35,
+          "path": "Sources/SwiftUIX/Intramodular/Presentation/Dismissal/DismissPresentationUnderlay.swift",
+          "start_line": 9
+        },
+        "status": "complete"
+      },
+      "id": "ds.dismiss-presentation-underlay",
+      "package": "SwiftUIX",
+      "symbol": "DismissPresentationUnderlay"
+    },
+    {
+      "details": {
+        "documentation": "Presents the system document picker.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "initializer signatures are outside the source review for this entry"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 13,
+          "path": "Sources/SwiftUIX/Intramodular/Documents/DocumentPicker.swift",
+          "start_line": 13
+        },
+        "status": "partial"
+      },
+      "id": "ds.document-picker",
+      "package": "SwiftUIX",
+      "symbol": "DocumentPicker"
+    },
+    {
+      "details": {
+        "signature": {
+          "parameters": [
+            {
+              "name": "action",
+              "required": true,
+              "type_kind": "object",
+              "type_text": "Action"
+            },
+            {
+              "name": "label",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "() -> Label"
+            }
+          ],
+          "type_text": "public init(\n        action: Action,\n        @ViewBuilder label: () -> Label\n    )"
+        },
+        "source_evidence": {
+          "end_line": 67,
+          "path": "Sources/SwiftUIX/Intramodular/Miscellaneous/Action/DynamicAction.swift",
+          "start_line": 49
+        },
+        "status": "complete"
+      },
+      "id": "ds.dynamic-action-button",
+      "package": "SwiftUIX",
+      "symbol": "DynamicActionButton"
+    },
+    {
+      "details": {
+        "documentation": "An interactive `Text` that can enter an edit-mode.",
+        "signature": {
+          "parameters": [
+            {
+              "default": "nil",
+              "name": "placeholder",
+              "required": false,
+              "type_kind": "string",
+              "type_text": "String?"
+            },
+            {
+              "name": "text",
+              "required": true,
+              "type_text": "Binding<String>"
+            },
+            {
+              "default": "nil",
+              "name": "isEditing",
+              "required": false,
+              "type_text": "Binding<Bool>?"
+            },
+            {
+              "default": "[.onDoubleTap]",
+              "name": "activation",
+              "required": false,
+              "type_kind": "collection",
+              "type_text": "Set<Activation>"
+            },
+            {
+              "default": "{ _ in }",
+              "name": "onCommit",
+              "required": false,
+              "type_kind": "function",
+              "type_text": "@escaping (String) -> Void"
+            }
+          ],
+          "type_text": "public init(\n        _ placeholder: String? = nil,\n        text: Binding<String>,\n        isEditing: Binding<Bool>? = nil,\n        activation: Set<Activation> = [.onDoubleTap],\n        onCommit: @escaping (String) -> Void = { _ in }\n    )"
+        },
+        "source_evidence": {
+          "end_line": 317,
+          "path": "Sources/SwiftUIX/Intramodular/Text/EditableText.swift",
+          "start_line": 10
+        },
+        "status": "complete"
+      },
+      "id": "ds.editable-text",
+      "package": "SwiftUIX",
+      "symbol": "EditableText"
+    },
+    {
+      "details": {
+        "signature": {
+          "parameters": [
+            {
+              "name": "update",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "@escaping (any _AppKitOrUIKitViewRepresentableContext) -> Void"
+            },
+            {
+              "default": "{ }",
+              "name": "dismantle",
+              "required": false,
+              "type_kind": "function",
+              "type_text": "@escaping () -> Void"
+            }
+          ],
+          "type_text": "public init(\n        update: @escaping (any _AppKitOrUIKitViewRepresentableContext) -> Void,\n        dismantle: @escaping () -> Void = { }\n    )"
+        },
+        "source_evidence": {
+          "end_line": 26,
+          "path": "Sources/SwiftUIX/Intramodular/Miscellaneous/EmptyAppKitOrUIKitViewRepresentable.swift",
+          "start_line": 7
+        },
+        "status": "complete"
+      },
+      "id": "ds.empty-app-kit-or-ui-kit-view-representable",
+      "package": "SwiftUIX",
+      "symbol": "EmptyAppKitOrUIKitViewRepresentable"
+    },
+    {
+      "details": {
+        "documentation": "A view that allows for inlined access to an `EnvironmentValues` key path.",
+        "signature": {
+          "parameters": [
+            {
+              "name": "keyPath",
+              "required": true,
+              "type_text": "KeyPath<EnvironmentValues, Value>"
+            },
+            {
+              "name": "content",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "@escaping (Value) -> Content"
+            }
+          ],
+          "type_text": "public init(\n        _ keyPath: KeyPath<EnvironmentValues, Value>,\n        @ViewBuilder content: @escaping (Value) -> Content\n    )"
+        },
+        "source_evidence": {
+          "end_line": 31,
+          "path": "Sources/SwiftUIX/Intermodular/Helpers/SwiftUI/EnvironmentValues+.swift",
+          "start_line": 10
+        },
+        "status": "complete"
+      },
+      "id": "ds.environment-value-access-view",
+      "package": "SwiftUIX",
+      "symbol": "EnvironmentValueAccessView"
+    },
+    {
+      "details": {
+        "signature": {
+          "parameters": [
+            {
+              "name": "value",
+              "required": true,
+              "type_kind": "boolean",
+              "type_text": "Bool"
+            },
+            {
+              "name": "content",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "() -> Content"
+            }
+          ],
+          "type_text": "public init(_ value: Bool, @ViewBuilder content: () -> Content)"
+        },
+        "source_evidence": {
+          "end_line": 38,
+          "path": "Sources/SwiftUIX/Intramodular/Miscellaneous/Utility Views/EvaluateBooleanView.swift",
+          "start_line": 8
+        },
+        "status": "complete"
+      },
+      "id": "ds.evaluate-boolean-view",
+      "package": "SwiftUIX",
+      "symbol": "EvaluateBooleanView"
+    },
+    {
+      "details": {
+        "signature": {
+          "parameters": [
+            {
+              "name": "content",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "@escaping (FrameReaderProxy) -> Content"
+            }
+          ],
+          "type_text": "public init(\n        @ViewBuilder content: @escaping (FrameReaderProxy) -> Content\n    )"
+        },
+        "source_evidence": {
+          "end_line": 102,
+          "path": "Sources/SwiftUIX/Intramodular/Geometry/FrameReader.swift",
+          "start_line": 78
+        },
+        "status": "complete"
+      },
+      "id": "ds.frame-reader",
+      "package": "SwiftUIX",
+      "symbol": "FrameReader"
+    },
+    {
+      "details": {
+        "documentation": "A horizontal spacer.",
+        "signature": {
+          "type_text": "@inlinable\n    public init()"
+        },
+        "source_evidence": {
+          "end_line": 23,
+          "path": "Sources/SwiftUIX/Intermodular/Helpers/SwiftUI/Spacer+.swift",
+          "start_line": 9
+        },
+        "status": "complete"
+      },
+      "id": "ds.h-spacer",
+      "package": "SwiftUIX",
+      "symbol": "HSpacer"
+    },
+    {
+      "details": {
+        "signature": {
+          "parameters": [
+            {
+              "name": "content",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "@escaping (HoverProxy) -> Content"
+            }
+          ],
+          "type_text": "public init(@ViewBuilder content: @escaping (HoverProxy) -> Content)"
+        },
+        "source_evidence": {
+          "end_line": 40,
+          "path": "Sources/SwiftUIX/Intramodular/Event Handling/HoverReader.swift",
+          "start_line": 17
+        },
+        "status": "complete"
+      },
+      "id": "ds.hover-reader",
+      "package": "SwiftUIX",
+      "symbol": "HoverReader"
+    },
+    {
+      "details": {
+        "documentation": "A view that arranges its children in a vertical/horizontal line.\nThe axis is determined in accordance to the size proposed by the parent container.\nThe preferred line is horizontal.",
+        "signature": {
+          "parameters": [
+            {
+              "default": ".center",
+              "name": "alignment",
+              "required": false,
+              "type_kind": "object",
+              "type_text": "Alignment"
+            },
+            {
+              "default": "nil,\n        @ViewBuilder",
+              "name": "spacing",
+              "required": false,
+              "type_kind": "object",
+              "type_text": "CGFloat?"
+            },
+            {
+              "name": "content",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "() -> Content"
+            }
+          ],
+          "type_text": "public init(\n        alignment: Alignment = .center,\n        spacing: CGFloat? = nil,\n        @ViewBuilder content: () -> Content\n    )"
+        },
+        "source_evidence": {
+          "end_line": 110,
+          "path": "Sources/SwiftUIX/Intramodular/Layout/AutomaticAxisStack.swift",
+          "start_line": 85
+        },
+        "status": "complete"
+      },
+      "id": "ds.hv-stack",
+      "package": "SwiftUIX",
+      "symbol": "HVStack"
+    },
+    {
+      "details": {
+        "documentation": "Presents the UIKit image picker.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "initializer signatures are outside the source review for this entry"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 42,
+          "path": "Sources/SwiftUIX/Intramodular/Images/ImagePicker.swift",
+          "start_line": 42
+        },
+        "status": "partial"
+      },
+      "id": "ds.image-picker",
+      "package": "SwiftUIX",
+      "symbol": "ImagePicker"
+    },
+    {
+      "details": {
+        "documentation": "A container view that recursively defines its content as a function of the content's size and coordinate space.",
+        "signature": {
+          "parameters": [
+            {
+              "name": "content",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "@escaping (IntrinsicGeometryProxy) -> Content"
+            }
+          ],
+          "type_text": "public init(\n        @ViewBuilder _ content: @escaping (IntrinsicGeometryProxy) -> Content\n    )"
+        },
+        "source_evidence": {
+          "end_line": 112,
+          "path": "Sources/SwiftUIX/Intramodular/Geometry/IntrinsicGeometryReader.swift",
+          "start_line": 71
+        },
+        "status": "complete"
+      },
+      "id": "ds.intrinsic-geometry-reader",
+      "package": "SwiftUIX",
+      "symbol": "IntrinsicGeometryReader"
+    },
+    {
+      "details": {
+        "documentation": "A container view that recursively defines its content as a function of the content's size.",
+        "signature": {
+          "parameters": [
+            {
+              "name": "content",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "@escaping (CGSize?) -> Content"
+            }
+          ],
+          "type_text": "public init(@ViewBuilder content: @escaping (CGSize?) -> Content)"
+        },
+        "source_evidence": {
+          "end_line": 39,
+          "path": "Sources/SwiftUIX/Intramodular/Geometry/IntrinsicSizeReader.swift",
+          "start_line": 9
+        },
+        "status": "complete"
+      },
+      "id": "ds.intrinsic-size-reader",
+      "package": "SwiftUIX",
+      "symbol": "IntrinsicSizeReader"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "no direct initializer was observed; synthesized or inherited initializer facts require compiler resolution"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 27,
+          "path": "Sources/SwiftUIX/Intermodular/Helpers/SwiftUI/Labeled.swift",
+          "start_line": 7
+        },
+        "status": "partial"
+      },
+      "id": "ds.labeled",
+      "package": "SwiftUIX",
+      "symbol": "Labeled"
+    },
+    {
+      "details": {
+        "documentation": "A view that appears lazily.",
+        "signature": {
+          "parameters": [
+            {
+              "default": ".inactive",
+              "name": "initial",
+              "required": false,
+              "type_text": "LazyAppearViewProxy.Appearance"
+            },
+            {
+              "default": "nil",
+              "name": "debounceInterval",
+              "required": false,
+              "type_kind": "object",
+              "type_text": "DispatchTimeInterval?"
+            },
+            {
+              "default": ".default",
+              "name": "animation",
+              "required": false,
+              "type_kind": "object",
+              "type_text": "Animation"
+            },
+            {
+              "default": "nil,\n        @ViewBuilder",
+              "name": "placeholder",
+              "required": false,
+              "type_kind": "object",
+              "type_text": "Placeholder?"
+            },
+            {
+              "name": "destination",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "@escaping (LazyAppearViewProxy) -> Content"
+            }
+          ],
+          "type_text": "public init(\n        initial: LazyAppearViewProxy.Appearance = .inactive,\n        debounceInterval: DispatchTimeInterval? = nil,\n        animation: Animation = .default,\n        placeholder: Placeholder? = nil,\n        @ViewBuilder destination: @escaping (LazyAppearViewProxy) -> Content\n    )"
+        },
+        "source_evidence": {
+          "end_line": 228,
+          "path": "Sources/SwiftUIX/Intermodular/Helpers/SwiftUI/LazyView.swift",
+          "start_line": 97
+        },
+        "status": "complete"
+      },
+      "id": "ds.lazy-appear-view",
+      "package": "SwiftUIX",
+      "symbol": "LazyAppearView"
+    },
+    {
+      "details": {
+        "documentation": "A lazily loaded view.",
+        "signature": {
+          "parameters": [
+            {
+              "name": "destination",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "@escaping () -> Body"
+            }
+          ],
+          "type_text": "@_optimize(none)\n    @inline(never)\n    public init(destination: @escaping () -> Body)"
+        },
+        "source_evidence": {
+          "end_line": 28,
+          "path": "Sources/SwiftUIX/Intermodular/Helpers/SwiftUI/LazyView.swift",
+          "start_line": 9
+        },
+        "status": "complete"
+      },
+      "id": "ds.lazy-view",
+      "package": "SwiftUIX",
+      "symbol": "LazyView"
+    },
+    {
+      "details": {
+        "documentation": "A rich visual representation of a link.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "no direct initializer was observed; synthesized or inherited initializer facts require compiler resolution"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 36,
+          "path": "Sources/SwiftUIX/Intermodular/Helpers/LinkPresentation/LinkPresentationView.swift",
+          "start_line": 12
+        },
+        "status": "partial"
+      },
+      "id": "ds.link-presentation-view",
+      "package": "SwiftUIX",
+      "symbol": "LinkPresentationView"
+    },
+    {
+      "details": {
+        "documentation": "Presents the system email composer.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "initializer signatures are outside the source review for this entry"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 13,
+          "path": "Sources/SwiftUIX/Intermodular/Helpers/MessageUI/MailComposer.swift",
+          "start_line": 13
+        },
+        "status": "partial"
+      },
+      "id": "ds.mail-composer",
+      "package": "SwiftUIX",
+      "symbol": "MailComposer"
+    },
+    {
+      "details": {
+        "documentation": "A control which presents navigated content when triggered.",
+        "signature": {
+          "parameters": [
+            {
+              "name": "destination",
+              "required": true,
+              "type_kind": "object",
+              "type_text": "Destination"
+            },
+            {
+              "name": "label",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "() -> Label"
+            }
+          ],
+          "type_text": "public init(destination: Destination, @ViewBuilder label: () -> Label)"
+        },
+        "source_evidence": {
+          "end_line": 30,
+          "path": "Sources/SwiftUIX/Intramodular/Presentation/Link/NavigationPresentationLink.swift",
+          "start_line": 10
+        },
+        "status": "complete"
+      },
+      "id": "ds.navigation-presentation-link",
+      "package": "SwiftUIX",
+      "symbol": "NavigationPresentationLink"
+    },
+    {
+      "details": {
+        "documentation": "A view that paginates its children along a given axis.",
+        "signature": {
+          "parameters": [
+            {
+              "name": "content",
+              "required": true,
+              "type_text": "AnyForEach<Page>"
+            },
+            {
+              "default": ".horizontal",
+              "name": "axis",
+              "required": false,
+              "type_kind": "object",
+              "type_text": "Axis"
+            },
+            {
+              "default": ".scroll",
+              "name": "transitionStyle",
+              "required": false,
+              "type_text": "UIPageViewController.TransitionStyle"
+            },
+            {
+              "default": "true",
+              "name": "showsIndicators",
+              "required": false,
+              "type_kind": "boolean",
+              "type_text": "Bool"
+            }
+          ],
+          "type_text": "public init(\n        content: AnyForEach<Page>,\n        axis: Axis = .horizontal,\n        transitionStyle: UIPageViewController.TransitionStyle = .scroll,\n        showsIndicators: Bool = true\n    )"
+        },
+        "source_evidence": {
+          "end_line": 136,
+          "path": "Sources/SwiftUIX/Intramodular/Pagination/PaginationView.swift",
+          "start_line": 28
+        },
+        "status": "complete"
+      },
+      "id": "ds.pagination-view",
+      "package": "SwiftUIX",
+      "symbol": "PaginationView"
+    },
+    {
+      "details": {
+        "documentation": "A view whose child is defined as a function of a `PaginationViewProxy` targeting the pagination views within the child.",
+        "signature": {
+          "parameters": [
+            {
+              "name": "content",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "@escaping (PaginationViewProxy) -> Content"
+            }
+          ],
+          "type_text": "public init(\n        @ViewBuilder content: @escaping (PaginationViewProxy) -> Content\n    )"
+        },
+        "source_evidence": {
+          "end_line": 75,
+          "path": "Sources/SwiftUIX/Intramodular/Pagination/PaginationViewReader.swift",
+          "start_line": 58
+        },
+        "status": "complete"
+      },
+      "id": "ds.pagination-view-reader",
+      "package": "SwiftUIX",
+      "symbol": "PaginationViewReader"
+    },
+    {
+      "details": {
+        "signature": {
+          "parameters": [
+            {
+              "name": "content",
+              "required": true,
+              "type_kind": "object",
+              "type_text": "Content"
+            }
+          ],
+          "type_text": "@_optimize(speed)\n    @inlinable\n    public init(content: Content)"
+        },
+        "source_evidence": {
+          "end_line": 31,
+          "path": "Sources/SwiftUIX/Intramodular/Miscellaneous/Utility Views/PassthroughView.swift",
+          "start_line": 9
+        },
+        "status": "complete"
+      },
+      "id": "ds.passthrough-view",
+      "package": "SwiftUIX",
+      "symbol": "PassthroughView"
+    },
+    {
+      "details": {
+        "documentation": "A view whose child is defined as a function of a preference value read from within the child.",
+        "signature": {
+          "parameters": [
+            {
+              "default": "Key.self,\n        @ViewBuilder",
+              "name": "keyType",
+              "required": false,
+              "type_text": "Key.Type"
+            },
+            {
+              "name": "content",
+              "required": true,
+              "type_text": "@escaping (Key.Value) -> Content"
+            }
+          ],
+          "type_text": "public init(\n        _ keyType: Key.Type = Key.self,\n        @ViewBuilder content: @escaping (Key.Value) -> Content\n    )"
+        },
+        "source_evidence": {
+          "end_line": 28,
+          "path": "Sources/SwiftUIX/Intramodular/Miscellaneous/Utility Views/PreferenceReader.swift",
+          "start_line": 9
+        },
+        "status": "complete"
+      },
+      "id": "ds.preference-reader",
+      "package": "SwiftUIX",
+      "symbol": "PreferenceReader"
+    },
+    {
+      "details": {
+        "signature": {
+          "parameters": [
+            {
+              "name": "key",
+              "required": true,
+              "type_text": "Key.Type"
+            },
+            {
+              "name": "value",
+              "required": true,
+              "type_text": "Key.Value"
+            }
+          ],
+          "type_text": "public init(key: Key.Type, value: Key.Value)"
+        },
+        "source_evidence": {
+          "end_line": 22,
+          "path": "Sources/SwiftUIX/Intermodular/Helpers/SwiftUI/PreferenceKey+.swift",
+          "start_line": 7
+        },
+        "status": "complete"
+      },
+      "id": "ds.preference-value",
+      "package": "SwiftUIX",
+      "symbol": "PreferenceValue"
+    },
+    {
+      "details": {
+        "signature": {
+          "parameters": [
+            {
+              "allowed_values": [
+                "`default`",
+                "hiddenTitleBar",
+                "plain",
+                "titleBar",
+                "_transparent"
+              ],
+              "name": "style",
+              "required": true,
+              "type_kind": "enum",
+              "type_text": "_WindowStyle"
+            },
+            {
+              "default": "nil,\n        @ViewBuilder",
+              "name": "position",
+              "required": false,
+              "type_text": "_CoordinateSpaceRelative<CGPoint>?"
+            },
+            {
+              "name": "content",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "@escaping () -> Content"
+            }
+          ],
+          "type_text": "public init(\n        style: _WindowStyle,\n        position: _CoordinateSpaceRelative<CGPoint>? = nil,\n        @ViewBuilder content: @escaping () -> Content\n    )"
+        },
+        "source_evidence": {
+          "end_line": 64,
+          "path": "Sources/SwiftUIX/Intramodular/Window/PresentWindow.swift",
+          "start_line": 9
+        },
+        "status": "complete"
+      },
+      "id": "ds.present-window",
+      "package": "SwiftUIX",
+      "symbol": "PresentWindow"
+    },
+    {
+      "details": {
+        "documentation": "A view for presenting a stack of views.\nLike `NavigationView`, but for modal presentation.",
+        "signature": {
+          "parameters": [
+            {
+              "name": "content",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "() -> Content"
+            }
+          ],
+          "type_text": "public init(@ViewBuilder content: () -> Content)"
+        },
+        "source_evidence": {
+          "end_line": 32,
+          "path": "Sources/SwiftUIX/Intramodular/Presentation/PresentationView.swift",
+          "start_line": 10
+        },
+        "status": "complete"
+      },
+      "id": "ds.presentation-view",
+      "package": "SwiftUIX",
+      "symbol": "PresentationView"
+    },
+    {
+      "details": {
+        "documentation": "A view that eventually produces its content.",
+        "signature": {
+          "parameters": [
+            {
+              "name": "publisher",
+              "required": true,
+              "type_kind": "object",
+              "type_text": "P"
+            },
+            {
+              "default": ".immediate",
+              "name": "subscriptionPolicy",
+              "required": false,
+              "type_kind": "object",
+              "type_text": "SubscriptionPolicy"
+            },
+            {
+              "name": "placeholder",
+              "required": true,
+              "type_kind": "object",
+              "type_text": "Placeholder"
+            },
+            {
+              "name": "content",
+              "required": true,
+              "type_text": "@escaping (Result<P.Output, P.Failure>) -> Content"
+            }
+          ],
+          "type_text": "public init(\n        publisher: P,\n        policy subscriptionPolicy: SubscriptionPolicy = .immediate,\n        placeholder: Placeholder,\n        @ViewBuilder content: @escaping (Result<P.Output, P.Failure>) -> Content\n    )"
+        },
+        "source_evidence": {
+          "end_line": 54,
+          "path": "Sources/SwiftUIX/Intramodular/Miscellaneous/Utility Views/PublisherOutputView.swift",
+          "start_line": 10
+        },
+        "status": "complete"
+      },
+      "id": "ds.publisher-output-view",
+      "package": "SwiftUIX",
+      "symbol": "PublisherOutputView"
+    },
+    {
+      "details": {
+        "documentation": "Displays a Quick Look preview on macOS.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "initializer signatures are outside the source review for this entry"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 22,
+          "path": "Sources/SwiftUIX/Intermodular/Helpers/Quartz/QuickLookPreview.swift",
+          "start_line": 22
+        },
+        "status": "partial"
+      },
+      "id": "ds.quick-look-preview",
+      "package": "SwiftUIX",
+      "symbol": "QuickLookPreview"
+    },
+    {
+      "details": {
+        "signature": {
+          "parameters": [
+            {
+              "name": "result",
+              "required": true,
+              "type_text": "Result<Success, Failure>"
+            },
+            {
+              "name": "success",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "@escaping (Success) -> SuccessView"
+            },
+            {
+              "name": "failure",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "@escaping (Failure) -> FailureView"
+            }
+          ],
+          "type_text": "public init(\n        _ result: Result<Success, Failure>,\n        @ViewBuilder success: @escaping (Success) -> SuccessView,\n        @ViewBuilder failure: @escaping (Failure) -> FailureView\n    )"
+        },
+        "source_evidence": {
+          "end_line": 73,
+          "path": "Sources/SwiftUIX/Intramodular/Miscellaneous/Utility Views/ResultView.swift",
+          "start_line": 8
+        },
+        "status": "complete"
+      },
+      "id": "ds.result-view",
+      "package": "SwiftUIX",
+      "symbol": "ResultView"
+    },
+    {
+      "details": {
+        "documentation": "A view that provides a visible standard interface for browsing the web.\nThis view has its own navigation bar and bottom toolbar.",
+        "signature": {
+          "parameters": [
+            {
+              "name": "url",
+              "required": true,
+              "type_kind": "object",
+              "type_text": "URL"
+            }
+          ],
+          "type_text": "public init(url: URL)"
+        },
+        "source_evidence": {
+          "end_line": 34,
+          "path": "Sources/SwiftUIX/Intermodular/Helpers/SafariServices/SafariView.swift",
+          "start_line": 13
+        },
+        "status": "complete"
+      },
+      "id": "ds.safari-view",
+      "package": "SwiftUIX",
+      "symbol": "SafariView"
+    },
+    {
+      "details": {
+        "documentation": "Presents a native search field.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "initializer signatures are outside the source review for this entry"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 12,
+          "path": "Sources/SwiftUIX/Intramodular/Search Bar/SearchBar.swift",
+          "start_line": 12
+        },
+        "status": "partial"
+      },
+      "id": "ds.search-bar",
+      "package": "SwiftUIX",
+      "symbol": "SearchBar"
+    },
+    {
+      "details": {
+        "documentation": "A view for presenting a stack of views representing a visible path in a navigation hierarchy.",
+        "signature": {
+          "parameters": [
+            {
+              "name": "content",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "() -> Content"
+            }
+          ],
+          "type_text": "public init(@ViewBuilder content: () -> Content)"
+        },
+        "source_evidence": {
+          "end_line": 25,
+          "path": "Sources/SwiftUIX/Intramodular/Navigation/StackNavigationView.swift",
+          "start_line": 9
+        },
+        "status": "complete"
+      },
+      "id": "ds.stack-navigation-view",
+      "package": "SwiftUIX",
+      "symbol": "StackNavigationView"
+    },
+    {
+      "details": {
+        "documentation": "A view representing the start of a `switch` control flow.",
+        "signature": {
+          "parameters": [
+            {
+              "name": "comparator",
+              "required": true,
+              "type_kind": "object",
+              "type_text": "Data"
+            }
+          ],
+          "type_text": "public init(_ comparator: Data)"
+        },
+        "source_evidence": {
+          "end_line": 19,
+          "path": "Sources/SwiftUIX/Intramodular/Miscellaneous/Control Flow/Switch/SwitchOver.swift",
+          "start_line": 8
+        },
+        "status": "complete"
+      },
+      "id": "ds.switch-over",
+      "package": "SwiftUIX",
+      "symbol": "SwitchOver"
+    },
+    {
+      "details": {
+        "documentation": "A control that displays an editable text interface.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "no direct initializer was observed; synthesized or inherited initializer facts require compiler resolution"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 59,
+          "path": "Sources/SwiftUIX/Intramodular/Text/TextView.swift",
+          "start_line": 17
+        },
+        "status": "partial"
+      },
+      "id": "ds.text-view",
+      "package": "SwiftUIX",
+      "symbol": "TextView"
+    },
+    {
+      "details": {
+        "signature": {
+          "parameters": [
+            {
+              "name": "key",
+              "required": true,
+              "type_text": "Key.Type"
+            },
+            {
+              "name": "callback",
+              "required": true,
+              "type_text": "@escaping (inout Key.Value) -> Void"
+            }
+          ],
+          "type_text": "public init(_ key: Key.Type, callback: @escaping (inout Key.Value) -> Void)"
+        },
+        "source_evidence": {
+          "end_line": 39,
+          "path": "Sources/SwiftUIX/Intermodular/Helpers/SwiftUI/PreferenceKey+.swift",
+          "start_line": 24
+        },
+        "status": "complete"
+      },
+      "id": "ds.transform-preference-value",
+      "package": "SwiftUIX",
+      "symbol": "TransformPreferenceValue"
+    },
+    {
+      "details": {
+        "documentation": "A view that unwraps an `Optional` to produce some content.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "no direct initializer was observed; synthesized or inherited initializer facts require compiler resolution"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 16,
+          "path": "Sources/SwiftUIX/Intramodular/Miscellaneous/Utility Views/UnwrapOptionalView.swift",
+          "start_line": 9
+        },
+        "status": "partial"
+      },
+      "id": "ds.unwrap-optional-view",
+      "package": "SwiftUIX",
+      "symbol": "UnwrapOptionalView"
+    },
+    {
+      "details": {
+        "documentation": "A vertical spacer.",
+        "signature": {
+          "type_text": "@inlinable\n    public init()"
+        },
+        "source_evidence": {
+          "end_line": 40,
+          "path": "Sources/SwiftUIX/Intermodular/Helpers/SwiftUI/Spacer+.swift",
+          "start_line": 26
+        },
+        "status": "complete"
+      },
+      "id": "ds.v-spacer",
+      "package": "SwiftUIX",
+      "symbol": "VSpacer"
+    },
+    {
+      "details": {
+        "documentation": "A view that arranges its children in a vertical/horizontal line.\nThe axis is determined in accordance to the size proposed by the parent container.\nThe preferred line is vertical.",
+        "signature": {
+          "parameters": [
+            {
+              "default": ".center",
+              "name": "alignment",
+              "required": false,
+              "type_kind": "object",
+              "type_text": "Alignment"
+            },
+            {
+              "default": "nil,\n        @ViewBuilder",
+              "name": "spacing",
+              "required": false,
+              "type_kind": "object",
+              "type_text": "CGFloat?"
+            },
+            {
+              "name": "content",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "() -> Content"
+            }
+          ],
+          "type_text": "public init(\n        alignment: Alignment = .center,\n        spacing: CGFloat? = nil,\n        @ViewBuilder content: () -> Content\n    )"
+        },
+        "source_evidence": {
+          "end_line": 141,
+          "path": "Sources/SwiftUIX/Intramodular/Layout/AutomaticAxisStack.swift",
+          "start_line": 116
+        },
+        "status": "complete"
+      },
+      "id": "ds.vh-stack",
+      "package": "SwiftUIX",
+      "symbol": "VHStack"
+    },
+    {
+      "details": {
+        "documentation": "Hosts SwiftUI content in a UIKit blur effect.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "initializer signatures are outside the source review for this entry"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 12,
+          "path": "Sources/SwiftUIX/Intramodular/Drawing & Graphics/Visual Effects/VisualEffectBlurView.swift",
+          "start_line": 12
+        },
+        "status": "partial"
+      },
+      "id": "ds.visual-effect-blur-view",
+      "package": "SwiftUIX",
+      "symbol": "VisualEffectBlurView"
+    },
+    {
+      "details": {
+        "documentation": "Hosts SwiftUI content in a UIKit visual effect.",
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "initializer signatures are outside the source review for this entry"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 12,
+          "path": "Sources/SwiftUIX/Intramodular/Drawing & Graphics/Visual Effects/VisualEffectView.swift",
+          "start_line": 12
+        },
+        "status": "partial"
+      },
+      "id": "ds.visual-effect-view",
+      "package": "SwiftUIX",
+      "symbol": "VisualEffectView"
+    },
+    {
+      "details": {
+        "field_gaps": [
+          {
+            "field": "signature.parameters",
+            "reason": "no direct initializer was observed; synthesized or inherited initializer facts require compiler resolution"
+          }
+        ],
+        "source_evidence": {
+          "end_line": 30,
+          "path": "Sources/SwiftUIX/Intramodular/Web/WebView.swift",
+          "start_line": 12
+        },
+        "status": "partial"
+      },
+      "id": "ds.web-view",
+      "package": "SwiftUIX",
+      "symbol": "WebView"
+    },
+    {
+      "details": {
+        "signature": {
+          "parameters": [
+            {
+              "name": "content",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "@escaping (WindowProxy) -> Content"
+            }
+          ],
+          "type_text": "public init(@ViewBuilder content: @escaping (WindowProxy) -> Content)"
+        },
+        "source_evidence": {
+          "end_line": 85,
+          "path": "Sources/SwiftUIX/Intramodular/Window/WindowReader.swift",
+          "start_line": 69
+        },
+        "status": "complete"
+      },
+      "id": "ds.window-reader",
+      "package": "SwiftUIX",
+      "symbol": "WindowReader"
+    },
+    {
+      "details": {
+        "signature": {
+          "parameters": [
+            {
+              "name": "action",
+              "required": true,
+              "type_kind": "object",
+              "type_text": "Action"
+            },
+            {
+              "name": "content",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "@escaping (Action) -> Content"
+            }
+          ],
+          "type_text": "public init(_ action: Action, _ content: @escaping (Action) -> Content)"
+        },
+        "source_evidence": {
+          "end_line": 47,
+          "path": "Sources/SwiftUIX/Intramodular/Miscellaneous/Action/DynamicAction.swift",
+          "start_line": 34
+        },
+        "status": "complete"
+      },
+      "id": "ds.with-dynamic-action",
+      "package": "SwiftUIX",
+      "symbol": "WithDynamicAction"
+    },
+    {
+      "details": {
+        "documentation": "A spacer in both the horizontal and the vertical axis.\n`XSpacer` expands to fill its entire container.",
+        "signature": {
+          "type_text": "@inlinable\n    public init()"
+        },
+        "source_evidence": {
+          "end_line": 63,
+          "path": "Sources/SwiftUIX/Intermodular/Helpers/SwiftUI/Spacer+.swift",
+          "start_line": 45
+        },
+        "status": "complete"
+      },
+      "id": "ds.x-spacer",
+      "package": "SwiftUIX",
+      "symbol": "XSpacer"
+    },
+    {
+      "details": {
+        "documentation": "A view that overlays its children, aligning them in both axes.\nSimilar to `ZStack`, but also fills the entire coordinate space of its container view if possible.",
+        "signature": {
+          "parameters": [
+            {
+              "default": ".center,\n        @ViewBuilder",
+              "name": "alignment",
+              "required": false,
+              "type_kind": "object",
+              "type_text": "Alignment"
+            },
+            {
+              "name": "content",
+              "required": true,
+              "type_kind": "function",
+              "type_text": "() -> Content"
+            }
+          ],
+          "type_text": "public init(\n        alignment: Alignment = .center,\n        @ViewBuilder content: () -> Content\n    )"
+        },
+        "source_evidence": {
+          "end_line": 38,
+          "path": "Sources/SwiftUIX/Intramodular/Layout/XStack.swift",
+          "start_line": 11
+        },
+        "status": "complete"
+      },
+      "id": "ds.x-stack",
+      "package": "SwiftUIX",
+      "symbol": "XStack"
+    },
+    {
+      "details": {
+        "signature": {
+          "type_text": "public init()"
+        },
+        "source_evidence": {
+          "end_line": 120,
+          "path": "Sources/SwiftUIX/Intramodular/Miscellaneous/Utility Views/ZeroSizeView.swift",
+          "start_line": 106
+        },
+        "status": "complete"
+      },
+      "id": "ds.zero-size-view",
+      "package": "SwiftUIX",
+      "symbol": "ZeroSizeView"
+    }
+  ],
+  "schema_version": 1
+}

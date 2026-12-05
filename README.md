@@ -61,6 +61,28 @@ and pass `--design-system neobrutalism --name 'Neobrutalism Components'`.
 Copy `src/styling/*.css` to the same path in the projection and pass
 `--root src/styling`. Token evidence already uses upstream paths.
 
+## SwiftUIX
+
+The [Swift registry](systems/swiftuix/releases/0.3.2/.wax/registries/swift.json)
+covers 64 public views imported with `import SwiftUIX`, including
+`CollectionView`, `ActivityIndicator`, `SearchBar`, and `TextView`.
+The [provenance](systems/swiftuix/releases/0.3.2/provenance.json) records
+the pinned [SwiftUIX 0.3.2 release](https://github.com/SwiftUIX/SwiftUIX/releases/tag/0.3.2)
+and lists the source-reviewed views added to the discovery output.
+
+```sh
+wax scan --language swift --root Sources \
+  --design-system https://raw.githubusercontent.com/Daio-io/wax-registries/main/systems/swiftuix/releases/0.3.2/.wax/registries/swift.json
+```
+
+SwiftUIX re-exports SwiftUI. Wax resolves unqualified calls with
+`import SwiftUIX` alone. When a file imports multiple modules, a qualified
+call such as `SwiftUIX.ActivityIndicator()` gives Wax the module identity.
+
+To regenerate, check out the pinned release and run the discovery command from
+provenance with Wax CLI and Swift pack `0.12.0-alpha1`. Review the supplements
+against the public declarations under `Sources/SwiftUIX`.
+
 ## Regenerate a registry
 
 Use Wax CLI and React pack `0.12.0-alpha1` for this release. The projection gives
