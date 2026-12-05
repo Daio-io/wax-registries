@@ -2,41 +2,6 @@
   "schema_version": 1,
   "entries": [
     {
-      "id": "mantine",
-      "name": "Mantine",
-      "revision": 1,
-      "subdir": "systems/mantine/releases/9.9.0",
-      "minimum_wax_version": "0.12.0-alpha1",
-      "definition": {
-        "path": ".wax/wax.config.json",
-        "sha256": "a51fd3b805eeb4d6ddffbfd0bd0bbeeb4f2941d3cd9112ea35863105b775b8ff"
-      },
-      "registries": {
-        "react": {
-          "path": ".wax/registries/react.json",
-          "sha256": "e98f754da7c46f1b8ebcfa11c0dcbee98d4433a7b83d25f7e216f21b3b10d115"
-        }
-      },
-      "provenance": {
-        "path": "provenance.json",
-        "sha256": "ab30cfe40ff056309d7bcea9dee1c92025e1e4c945796aa3d2f15bb41da5d42c"
-      },
-      "upstream": [
-        {
-          "source": "https://github.com/mantinedev/mantine",
-          "version": "99a231d746fe970fa908a0480173eada471eec18"
-        }
-      ],
-      "coverage": [
-        "Top-level React components and public compound components imported from @mantine/core",
-        "Default theme black and white color literals"
-      ],
-      "gaps": [
-        "Other Mantine packages, including @mantine/dates and @mantine/charts",
-        "Shade palette tuples, other theme token families and complete inherited prop signatures"
-      ]
-    },
-    {
       "id": "neobrutalism",
       "name": "Neobrutalism Components",
       "revision": 1,
@@ -138,6 +103,41 @@
       ],
       "gaps": [
         "Standalone SVG and design-tool assets"
+      ]
+    },
+    {
+      "id": "mantine",
+      "name": "Mantine",
+      "revision": 1,
+      "subdir": "systems/mantine/releases/9.9.0",
+      "minimum_wax_version": "0.12.0-alpha1",
+      "definition": {
+        "path": ".wax/wax.config.json",
+        "sha256": "a51fd3b805eeb4d6ddffbfd0bd0bbeeb4f2941d3cd9112ea35863105b775b8ff"
+      },
+      "registries": {
+        "react": {
+          "path": ".wax/registries/react.json",
+          "sha256": "e98f754da7c46f1b8ebcfa11c0dcbee98d4433a7b83d25f7e216f21b3b10d115"
+        }
+      },
+      "provenance": {
+        "path": "provenance.json",
+        "sha256": "ab30cfe40ff056309d7bcea9dee1c92025e1e4c945796aa3d2f15bb41da5d42c"
+      },
+      "upstream": [
+        {
+          "source": "https://github.com/mantinedev/mantine",
+          "version": "99a231d746fe970fa908a0480173eada471eec18"
+        }
+      ],
+      "coverage": [
+        "Top-level React components and public compound components imported from @mantine/core",
+        "Default theme black and white color literals"
+      ],
+      "gaps": [
+        "Other Mantine packages, including @mantine/dates and @mantine/charts",
+        "Shade palette tuples, other theme token families and complete inherited prop signatures"
       ]
     },
     {
