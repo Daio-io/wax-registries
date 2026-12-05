@@ -39,6 +39,42 @@
       ]
     },
     {
+      "id": "compose-material3",
+      "name": "Jetpack Compose Material 3",
+      "revision": 1,
+      "subdir": "systems/compose-material3/releases/1.5.0",
+      "minimum_wax_version": "0.12.0-alpha1",
+      "definition": {
+        "path": ".wax/wax.config.json",
+        "sha256": "78a316a1d8b563cbee8117f889032ccfed10e6c04733755b43b624a4a4a74279"
+      },
+      "registries": {
+        "compose": {
+          "path": ".wax/registries/compose.json",
+          "sha256": "74ea135e0e6e9675be6cd77a1ae2f27c8343d1af0a84ca5988d6a10fc88ffb54"
+        }
+      },
+      "provenance": {
+        "path": "provenance.json",
+        "sha256": "1d74092fca5496aa955fbf9034ddd1444d8287107be4422b02e7f62a3d95255f"
+      },
+      "upstream": [
+        {
+          "source": "https://android.googlesource.com/platform/frameworks/support",
+          "version": "1.5.0"
+        }
+      ],
+      "coverage": [
+        "Public Kotlin-callable Material 3 composables, including MaterialTheme and MaterialExpressiveTheme, scoped to their actual import packages",
+        "Public MaterialTheme colorScheme, typography and shapes role references"
+      ],
+      "gaps": [
+        "Component records represent one public symbol each. When available, the signature describes one overload",
+        "Token values depend on the app theme and are omitted",
+        "Adaptive, Wear, ripple and other separately published Material 3 modules"
+      ]
+    },
+    {
       "id": "radix-colors",
       "name": "Radix Colors",
       "revision": 1,

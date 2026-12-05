@@ -36,6 +36,42 @@ wax registry delete public-shadcn-r1
 wax registry install --version 1 shadcn
 ```
 
+## Jetpack Compose Material 3
+
+The [Compose registry](systems/compose-material3/releases/1.5.0/.wax/registries/compose.json)
+covers 154 public composables and 86 theme roles in AndroidX Material 3
+`1.5.0`. It matches imports from `androidx.compose.material3` and the
+core module's carousel and pull-to-refresh packages. Theme roles such as
+`MaterialTheme.colorScheme.primary` are tracked by reference. Apps can override
+their values.
+
+```sh
+wax scan --language compose --root app/src/main \
+  --design-system https://raw.githubusercontent.com/Daio-io/wax-registries/main/systems/compose-material3/releases/1.5.0/.wax/registries/compose.json
+```
+
+To regenerate the artifact, unpack the Material 3 module from the AndroidX
+commit recorded in [provenance](systems/compose-material3/releases/1.5.0/provenance.json).
+Use Wax CLI and Compose pack `0.12.0-alpha1`. The generator filters the
+discovery output against AndroidX's public API signatures and adds the theme
+roles from Kotlin declarations.
+
+```sh
+upstream=$(mktemp -d)
+commit=919e948eaa351c590e7e6fc89d4014fad7a6e78c
+curl --fail --silent --show-error --location \
+  "https://android.googlesource.com/platform/frameworks/support/+archive/$commit/compose/material3/material3.tar.gz" \
+  --output "$upstream/material3.tar.gz"
+tar -xzf "$upstream/material3.tar.gz" -C "$upstream"
+wax registry discover --repo-root "$upstream" --design-system compose-material3 \
+  --name 'Jetpack Compose Material 3' --language compose \
+  --root src/commonMain/kotlin/androidx/compose/material3 \
+  --root src/androidMain/kotlin/androidx/compose/material3 \
+  --root src/jvmAndAndroidMain/kotlin/androidx/compose/material3 \
+  --dry-run > "$upstream/discovered.json"
+python3 scripts/generate-compose-material3.py "$upstream" "$upstream/discovered.json" > compose.json
+```
+
 ## Neobrutalism Components
 
 The [React registry](systems/neobrutalism/releases/d9bc689/.wax/registries/react.json)
