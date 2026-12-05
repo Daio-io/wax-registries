@@ -2,42 +2,6 @@
   "schema_version": 1,
   "entries": [
     {
-      "id": "mui",
-      "name": "Material UI",
-      "revision": 1,
-      "subdir": "systems/mui/releases/9.6.0",
-      "minimum_wax_version": "0.12.0-alpha1",
-      "definition": {
-        "path": ".wax/wax.config.json",
-        "sha256": "6c384c6cd1e81d65b9ac4b0a37bdbb9cb7bb2211ab252323132b694f9439c8ae"
-      },
-      "registries": {
-        "react": {
-          "path": ".wax/registries/react.json",
-          "sha256": "404b85d9b78df4a4d4090efedcdd14c35c64447b1c7d70eb621e7a102062e0af"
-        }
-      },
-      "provenance": {
-        "path": "provenance.json",
-        "sha256": "9059dd65d443287b65e9f375aec330a8a9be6eb37646b114c11bfc14109020ba"
-      },
-      "upstream": [
-        {
-          "source": "https://github.com/mui/material-ui",
-          "version": "9.6.0"
-        }
-      ],
-      "coverage": [
-        "Named React component imports from @mui/material, including layout and ThemeProvider",
-        "Literal colors.common.black and colors.common.white tokens from @mui/material"
-      ],
-      "gaps": [
-        "Package-qualified scans resolve named imports. Default subpath imports such as @mui/material/Button are unresolved in the current React pack.",
-        "Props details are partial for components whose signature comes from a declaration file, factory, or re-export",
-        "The broader palette, theme overrides, MUI X, and the icon package are outside this snapshot"
-      ]
-    },
-    {
       "id": "neobrutalism",
       "name": "Neobrutalism Components",
       "revision": 1,
@@ -207,6 +171,42 @@
       ],
       "gaps": [
         "Theme CSS tokens; runtime helpers; six public pass-through exports are carried forward from the prior registry"
+      ]
+    },
+    {
+      "id": "mui",
+      "name": "Material UI",
+      "revision": 1,
+      "subdir": "systems/mui/releases/9.6.0",
+      "minimum_wax_version": "0.12.0-alpha1",
+      "definition": {
+        "path": ".wax/wax.config.json",
+        "sha256": "6c384c6cd1e81d65b9ac4b0a37bdbb9cb7bb2211ab252323132b694f9439c8ae"
+      },
+      "registries": {
+        "react": {
+          "path": ".wax/registries/react.json",
+          "sha256": "404b85d9b78df4a4d4090efedcdd14c35c64447b1c7d70eb621e7a102062e0af"
+        }
+      },
+      "provenance": {
+        "path": "provenance.json",
+        "sha256": "9059dd65d443287b65e9f375aec330a8a9be6eb37646b114c11bfc14109020ba"
+      },
+      "upstream": [
+        {
+          "source": "https://github.com/mui/material-ui",
+          "version": "9.6.0"
+        }
+      ],
+      "coverage": [
+        "Named React component imports from @mui/material, including layout and ThemeProvider",
+        "Literal colors.common.black and colors.common.white tokens from @mui/material"
+      ],
+      "gaps": [
+        "Package-qualified scans resolve named imports. Default subpath imports such as @mui/material/Button are unresolved in the current React pack.",
+        "Props details are partial for components whose signature comes from a declaration file, factory, or re-export",
+        "The broader palette, theme overrides, MUI X, and the icon package are outside this snapshot"
       ]
     },
     {
