@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "upstream": {
+    "repository": "https://github.com/mantinedev/mantine",
+    "package": "@mantine/core",
+    "version": "9.9.0",
+    "commit": "99a231d746fe970fa908a0480173eada471eec18",
+    "source_root": "packages/@mantine/core/src",
+    "tag": "9.9.0"
+  },
+  "generation": {
+    "command": "wax registry discover --repo-root \"$upstream\" --design-system mantine --name \"Mantine\" --language react --root packages/@mantine/core/src --dry-run",
+    "wax_version": "0.12.0-alpha1",
+    "react_pack_version": "0.12.0-alpha1",
+    "public_api_review": {
+      "entry_point": "packages/@mantine/core/src/index.ts",
+      "typescript_version": "5.9.3",
+      "method": "Resolve PascalCase runtime exports to TSX declarations with the TypeScript checker. Follow local declaration aliases and review PascalCase static component properties on the exported API. Keep Wax discovery details where available. Use declaration or assignment locations as source evidence for the remaining components.",
+      "wax_discovered_components": 51,
+      "source_reviewed_components": 413
+    }
+  },
+  "component_count": 464,
+  "token_count": 2
+}
