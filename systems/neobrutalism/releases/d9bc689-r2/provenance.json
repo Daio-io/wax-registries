@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "upstream": {
+    "repository": "https://github.com/ekmas/neobrutalism-components",
+    "tag": null,
+    "commit": "d9bc68914485a1d7761c7c48a7d10c23844e8468",
+    "source_root": "src/components/ui",
+    "theme_root": "src/styling"
+  },
+  "generation": {
+    "command": "WAX_HOME=\"$wax_home\" wax registry discover --repo-root \"$projection\" --design-system neobrutalism --name 'Neobrutalism Components' --language react --root ui --root src/styling --dry-run",
+    "wax_version": "0.14.0-alpha.1",
+    "react_pack_version": "0.14.0-alpha.1",
+    "import_pattern": "@/components/ui/<file>",
+    "excluded_files": [
+      "src/components/ui/combobox.tsx",
+      "src/components/ui/data-table.tsx"
+    ]
+  },
+  "component_count": 342,
+  "token_count": 27
+}

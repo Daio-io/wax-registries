@@ -39,6 +39,43 @@
       ]
     },
     {
+      "id": "neobrutalism",
+      "name": "Neobrutalism Components",
+      "revision": 2,
+      "subdir": "systems/neobrutalism/releases/d9bc689-r2",
+      "minimum_wax_version": "0.12.0-alpha1",
+      "definition": {
+        "path": ".wax/wax.config.json",
+        "sha256": "b8473b3373e3f5ccfd3bc83c8b59b8d935d3cbbd5e59e8d39831944a7de9fd33"
+      },
+      "registries": {
+        "react": {
+          "path": ".wax/registries/react.json",
+          "sha256": "ec0b1c6fa202d86c4e5575d3ca57ccb60702383fe088bd7263579c419ba01f0b"
+        }
+      },
+      "provenance": {
+        "path": "provenance.json",
+        "sha256": "25aeb8b81b1e0b8e59d9e9a283393009ce446f5d6acfb1abf70722cbebaeb7c8"
+      },
+      "upstream": [
+        {
+          "source": "https://github.com/ekmas/neobrutalism-components",
+          "version": "d9bc68914485a1d7761c7c48a7d10c23844e8468"
+        }
+      ],
+      "coverage": [
+        "React components from src/components/ui with shadcn-style @/components/ui/<file> imports",
+        "Tailwind v4 theme tokens from the @theme inline block in src/styling/globals.css"
+      ],
+      "gaps": [
+        "Upstream has no release tags; this release is pinned to a main-branch commit",
+        "DirectionProvider is missing because the React pack does not follow re-exports from @base-ui/react",
+        "Dark-mode values; tokens record the light :root values",
+        "Copy-paste demos combobox.tsx and data-table.tsx, which are not published in the upstream registry.json"
+      ]
+    },
+    {
       "id": "radix-colors",
       "name": "Radix Colors",
       "revision": 1,

@@ -38,7 +38,7 @@ wax registry install --version 1 shadcn
 
 ## Neobrutalism Components
 
-The [React registry](systems/neobrutalism/releases/d9bc689/.wax/registries/react.json)
+The [revision 2 React registry](systems/neobrutalism/releases/d9bc689-r2/.wax/registries/react.json)
 contains source evidence and signatures for 342 components and 27 Tailwind v4
 theme tokens from
 [`ekmas/neobrutalism-components`](https://github.com/ekmas/neobrutalism-components).
@@ -47,19 +47,26 @@ Upstream publishes no release tags, so this release is pinned to commit
 It covers stock `@/components/ui/<file>` imports installed with the shadcn CLI.
 The tokens come from the `@theme inline` block in `src/styling/globals.css`.
 The [catalogue index](catalog/index.json) lists the components that discovery
-misses.
+misses. Revision 2 was generated with Wax `0.14.0-alpha.1`, which reads props
+from `forwardRef` and `React.FC` type arguments and records native element and
+imported base props as inherited `...` parameters. Revision 1 stays at
+[`d9bc689`](systems/neobrutalism/releases/d9bc689/.wax/registries/react.json),
+so `public:neobrutalism@1` pins keep resolving to the same files.
 
 ```sh
 wax scan --language react --root src \
-  --design-system https://raw.githubusercontent.com/Daio-io/wax-registries/main/systems/neobrutalism/releases/d9bc689/.wax/registries/react.json
+  --design-system https://raw.githubusercontent.com/Daio-io/wax-registries/main/systems/neobrutalism/releases/d9bc689-r2/.wax/registries/react.json
 ```
+
+The catalogue selector `public:neobrutalism@2` resolves the same revision.
 
 To regenerate it, follow the shadcn/ui steps below with these inputs. Clone
 the upstream with a full checkout and check out the pinned commit. Set
 `source_root=src/components/ui`, skip `combobox.tsx` and `data-table.tsx`,
 and pass `--design-system neobrutalism --name 'Neobrutalism Components'`.
 Copy `src/styling/*.css` to the same path in the projection and pass
-`--root src/styling`. Token evidence already uses upstream paths.
+`--root src/styling`. Token evidence already uses upstream paths. Use Wax CLI
+and React pack `0.14.0-alpha.1` for revision 2.
 
 ## Regenerate a registry
 
