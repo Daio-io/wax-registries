@@ -211,6 +211,39 @@
       ]
     },
     {
+      "id": "radix-themes",
+      "name": "Radix Themes",
+      "revision": 2,
+      "subdir": "systems/radix-themes/releases/3.3.0-r2",
+      "minimum_wax_version": "0.10.2-alpha.1",
+      "definition": {
+        "path": ".wax/wax.config.json",
+        "sha256": "2a510f47503fda62e9d53d2847bdb80096c358eb581167fdd0d31776cd338c6b"
+      },
+      "registries": {
+        "react": {
+          "path": ".wax/registries/react.json",
+          "sha256": "63b69b804456ded8d2c80a85ec0647426ebe86192c4c8e0234ef36769c7cdeb3"
+        }
+      },
+      "provenance": {
+        "path": "provenance.json",
+        "sha256": "af7c9fcf089222c117b18adea544e4365a2f29e0342e7daecd77a4f7fe2e0729"
+      },
+      "upstream": [
+        {
+          "source": "https://github.com/radix-ui/themes",
+          "version": "@radix-ui/themes@3.3.0"
+        }
+      ],
+      "coverage": [
+        "React components from the public Themes entry point"
+      ],
+      "gaps": [
+        "Theme CSS tokens; runtime helpers; six public pass-through exports are carried forward from the prior registry"
+      ]
+    },
+    {
       "id": "shadcn",
       "name": "shadcn/ui",
       "revision": 1,
@@ -229,6 +262,41 @@
       "provenance": {
         "path": "provenance.json",
         "sha256": "90c9f3aee96a2e1c509cf86ac441556e1d13bc37fffe67f5d6214ba77be7da1c"
+      },
+      "upstream": [
+        {
+          "source": "https://github.com/shadcn-ui/ui",
+          "version": "shadcn@4.23.0"
+        }
+      ],
+      "coverage": [
+        "React components from the Radix base with @/components/ui/<file> imports",
+        "Tailwind v4 theme tokens from the @theme inline block of the documented globals.css, with the default neutral base colour"
+      ],
+      "gaps": [
+        "Base UI, alternative import aliases, and base colours other than neutral",
+        "Dark-mode values; tokens record the light :root values"
+      ]
+    },
+    {
+      "id": "shadcn",
+      "name": "shadcn/ui",
+      "revision": 2,
+      "subdir": "systems/shadcn/releases/4.23.0-r2",
+      "minimum_wax_version": "0.12.0-alpha1",
+      "definition": {
+        "path": ".wax/wax.config.json",
+        "sha256": "5c1a3fd2243bb4863221442ba2738ae11568d2d6278e257cb4d76ae34455461e"
+      },
+      "registries": {
+        "react": {
+          "path": ".wax/registries/react.json",
+          "sha256": "01d481b428395e268bcea8b083f03c16105a77fbfd22c3a592356eb047bb7752"
+        }
+      },
+      "provenance": {
+        "path": "provenance.json",
+        "sha256": "e9090c21cd88fadbc1bc61296671e30f3438e7ef02100cdb10dc8aaa868edeea"
       },
       "upstream": [
         {
