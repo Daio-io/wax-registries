@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "upstream": {
+    "repository": "https://github.com/shadcn-ui/ui",
+    "tag": "shadcn@4.23.0",
+    "commit": "96da9cc7f1aa10580a3741664e2a77c721206c00",
+    "source_root": "apps/v4/registry/bases/radix/ui"
+  },
+  "generation": {
+    "command": "WAX_HOME=\"$wax_home\" wax registry discover --repo-root \"$projection\" --design-system shadcn --name 'shadcn/ui' --language react --root ui --root styles --dry-run",
+    "wax_version": "0.14.0-alpha.1",
+    "react_pack_version": "0.14.0-alpha.1",
+    "import_pattern": "@/components/ui/<file>",
+    "tailwind_theme": {
+      "source": "apps/v4/content/docs/installation/manual.mdx",
+      "start_line": 72,
+      "end_line": 196,
+      "projection": "styles/globals.css",
+      "note": "The shadcn CLI generates the theme CSS at init, so discovery reads the globals.css block from the manual installation guide. Token evidence lines point at the guide."
+    }
+  },
+  "component_count": 356,
+  "token_count": 39
+}

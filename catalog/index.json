@@ -240,6 +240,41 @@
         "Base UI, alternative import aliases, and base colours other than neutral",
         "Dark-mode values; tokens record the light :root values"
       ]
+    },
+    {
+      "id": "shadcn",
+      "name": "shadcn/ui",
+      "revision": 2,
+      "subdir": "systems/shadcn/releases/4.23.0-r2",
+      "minimum_wax_version": "0.12.0-alpha1",
+      "definition": {
+        "path": ".wax/wax.config.json",
+        "sha256": "5c1a3fd2243bb4863221442ba2738ae11568d2d6278e257cb4d76ae34455461e"
+      },
+      "registries": {
+        "react": {
+          "path": ".wax/registries/react.json",
+          "sha256": "01d481b428395e268bcea8b083f03c16105a77fbfd22c3a592356eb047bb7752"
+        }
+      },
+      "provenance": {
+        "path": "provenance.json",
+        "sha256": "e9090c21cd88fadbc1bc61296671e30f3438e7ef02100cdb10dc8aaa868edeea"
+      },
+      "upstream": [
+        {
+          "source": "https://github.com/shadcn-ui/ui",
+          "version": "shadcn@4.23.0"
+        }
+      ],
+      "coverage": [
+        "React components from the Radix base with @/components/ui/<file> imports",
+        "Tailwind v4 theme tokens from the @theme inline block of the documented globals.css, with the default neutral base colour"
+      ],
+      "gaps": [
+        "Base UI, alternative import aliases, and base colours other than neutral",
+        "Dark-mode values; tokens record the light :root values"
+      ]
     }
   ]
 }
